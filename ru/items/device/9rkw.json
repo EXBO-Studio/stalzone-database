@@ -1,0 +1,272 @@
+{
+  "id": "9rkw",
+  "category": "device",
+  "name": {
+    "type": "translation",
+    "key": "item.device.dshd_sak1.name",
+    "args": {},
+    "lines": {
+      "ru": "Детектор широкого диапазона САК-1",
+      "en": "SAC-1 Wide Range Detector",
+      "es": "Detector de gran alcance SAK-1",
+      "fr": "Détecteur Longue Portée SAK-1",
+      "ko": "SAC-1 광역 탐지기"
+    }
+  },
+  "color": "RANK_NEWBIE",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.newbie",
+            "args": {},
+            "lines": {
+              "ru": "Новичок",
+              "en": "Newbie",
+              "es": "Novato",
+              "fr": "Débutant",
+              "ko": "초보자"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.device",
+            "args": {},
+            "lines": {
+              "ru": "Устройства",
+              "en": "Devices",
+              "es": "Dispositivos",
+              "fr": "Appareils",
+              "ko": "장치"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 2.0,
+          "formatted": {
+            "value": {
+              "ru": "2 кг",
+              "en": "2 kg",
+              "es": "2 kg",
+              "fr": "2 kg",
+              "ko": "2 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.durability",
+            "args": {},
+            "lines": {
+              "ru": "Прочность",
+              "en": "Durability",
+              "es": "Durabilidad",
+              "fr": "Durabilité",
+              "ko": "내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.energy",
+            "args": {},
+            "lines": {
+              "ru": "Заряд",
+              "en": "Charge",
+              "es": "Carga",
+              "fr": "Charge",
+              "ko": "충전"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.energy_value",
+            "args": {
+              "currentEnergy": "1000.0",
+              "maxEnergy": "1000.0",
+              "energy": "100.0"
+            },
+            "lines": {
+              "ru": "1000/1 000 mAh (100%)",
+              "en": "1000/1,000 mAh (100%)",
+              "es": "1000/1.000 mAh (100 %)",
+              "fr": "1000/1 000 mAh (100 %)",
+              "ko": "1000/1,000 mAh (100%)"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.scan_range",
+            "args": {},
+            "lines": {
+              "ru": "Радиус сканирования",
+              "en": "Scan range",
+              "es": "Alcance del escaneo",
+              "fr": "Portée du scan",
+              "ko": "스캔 범위"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.scan_range.format",
+            "args": {
+              "range": "250"
+            },
+            "lines": {
+              "ru": "250 м",
+              "en": "250m",
+              "es": "250m",
+              "fr": "250m",
+              "ko": "250m"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.scan_energy_consuming",
+            "args": {},
+            "lines": {
+              "ru": "Потреб. энергии",
+              "en": "Energy consumption",
+              "es": "Consumo de energía",
+              "fr": "Consommation d\u0027énergie",
+              "ko": "에너지 소모량"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.scan_energy_consuming.format",
+            "args": {
+              "energyConsuming": "100"
+            },
+            "lines": {
+              "ru": "100 mAh",
+              "en": "100 mAh",
+              "es": "100 mAh",
+              "fr": "100 m Ah",
+              "ko": "100 mAh"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.device.dshd_sak1.description",
+        "args": {},
+        "lines": {
+          "ru": "Кустарный сканер аномальных колебаний, или же САК-1.\\nВ основе устройства лежит классический детектор, распространившийся среди сталкеров еще в районе 2017 года.\\nЧасть деталей заменена на самодельный аналог согласно компоновке оригинальной платы с образца №137-ВА.\\nХотя технические характеристики у устройства не ахти, но модификация все же позволяет засечь не только сигналы обычных радиомаячков, но и определенную аномальную активность.",
+          "en": "A jury-rigged scanner for anomalous fluctuations, aka the SAC-1.\\nThe device is based on a classic detector that started making the rounds among stalkers back around 2017.\\nSome of its components have been swapped out for homemade equivalents, following the layout of the original board from No. 137-VA.\\nIts technical specs are nothing to write home about, but the modification still lets it pick up not only signals from standard radio beacons, but certain kinds of anomalous activity as well.",
+          "es": "Escáner improvisado de oscilaciones anómalas, también conocido como SAK-1.\\nEl dispositivo se basa en un detector clásico que se extendió entre los stalkers ya en torno a 2017.\\nParte de las piezas se sustituyó por un equivalente casero siguiendo la disposición de la placa original del modelo n.° 137-IA.\\nAunque las características técnicas del dispositivo no son gran cosa, la modificación permite detectar no solo señales de radiobalizas comunes, sino también cierta actividad anómala.",
+          "fr": "Scanner artisanal de fluctuations anormales, ou SAC-1.\\n\\nL\u0027appareil est basé sur un détecteur classique, répandu parmi les stalkers dès 2017.\\nCertaines pièces ont été remplacées par des équivalents faits maison, conformément à la configuration de la carte originale du modèle n°137-VA.\\n\\nBien que les caractéristiques techniques de l\u0027appareil ne soient pas exceptionnelles, cette modification permet néanmoins de détecter non seulement les signaux des balises radio ordinaires, mais aussi une certaine activité anormale.",
+          "ko": "수제 변칙 진동 스캐너, 또는 SAK-1이다.\\n이 장치는 2017년경 스토커들 사이에서 널리 퍼진 고전적인 탐지기를 기반으로 한다.\\n일부 부품은 137-VA 샘플의 원본 기판 배치에 맞춰 제작한 수제 부품으로 교체했다.\\n기술 사양은 뛰어나지 않지만, 이 개조를 통해 일반 무선 비콘의 신호뿐만 아니라 특정 변칙 활동까지 감지한다."
+        }
+      }
+    }
+  ]
+}

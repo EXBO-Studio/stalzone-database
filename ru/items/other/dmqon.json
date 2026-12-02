@@ -1,0 +1,122 @@
+{
+  "id": "dmqon",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.sr3m_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Слоты»",
+      "en": "Slots",
+      "es": "Tragaperras",
+      "fr": "Slots",
+      "ko": "슬롯"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.sr3m_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "По слухам, значительная часть бандитов пришла в Зону из-за долгов, полученных в азартных играх.\\n\\nДостоверную статистику никто не собирал, однако эта кастомизация, принадлежавшая одному из бойцов «Черного Рынка», говорит сама за себя.",
+          "en": "Rumor has it that a significant number of bandits came to the Zone because of gambling debts.\\n\\nNo one has compiled reliable statistics, but this customization, once owned by one of the Black Market’s fighters, speaks for itself.",
+          "es": "Según los rumores, una parte considerable de los bandidos llegó a la Zona debido a deudas contraídas en juegos de azar.\\n\\nNadie ha recopilado estadísticas fiables al respecto, pero esta personalización, que perteneció a uno de los combatientes del Mercado Negro, habla por sí sola.",
+          "fr": "Selon les rumeurs, une grande partie des bandits est venue dans la Zone à cause de dettes contractées dans les jeux d’argent.\\n\\nPersonne n\u0027a recueilli de statistiques fiables, mais cette personnalisation, qui appartenait à l\u0027un des combattants du « Marché noir », en dit long.",
+          "ko": "소문에 따르면 상당수의 약탈자들이 도박 빚을 지고 지대에 들어왔다고 한다.\\n\\n정확한 통계를 낸 사람은 없지만, \u0027블랙마켓\u0027 소속 전투원이 사용하던 이 커스텀 장비만 봐도 무슨 말인지 알 수 있다."
+        }
+      }
+    },
+    {},
+    {}
+  ]
+}

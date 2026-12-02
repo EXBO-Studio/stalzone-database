@@ -1,0 +1,121 @@
+{
+  "id": "96mvz",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.aug_a3_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Ядерный закат»",
+      "en": "Nuclear Sunset",
+      "es": "Ocaso nuclear",
+      "fr": "Crépuscule nucléaire",
+      "ko": "핵의 황혼"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.aug_a3_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Большинство обитателей Зоны привыкли к порядкам Зоны. Некоторые из них довольны и тем, что ЧЗО ограничена Периметром. Однако немногим сталкерам мало локального постапокалипсиса — им нужен глобальный.",
+          "en": "Most inhabitants of the Zone have grown accustomed to its ways. Some are even content with the CEZ being confined within the Perimeter. However, for a handful of stalkers, a localized post-apocalypse isn\u0027t enough—they want a global one.",
+          "es": "La mayoría de los habitantes de la Zona se han acostumbrado a sus normas. Algunos incluso están satisfechos con que la Zona de Exclusión de Chernóbil esté delimitada por el Perímetro. Sin embargo, para unos pocos acechadores, un postapocalipsis local no es suficiente: necesitan uno global.",
+          "fr": "La plupart des habitants de la Zone se sont habitués à ses règles. Certains se satisfont même du fait qu\u0027elle soit délimitée par le Périmètre. Mais pour une poignée de stalkers, une apocalypse locale, ce n\u0027est pas assez. Il leur faut carrément une apocalypse mondiale !",
+          "ko": "구역의 주민 대부분은 구역의 질서에 익숙해졌다. 그중에는 체르노빌 금지 구역이 경계선 안에 갇혀 있다는 사실만으로도 만족하는 이들이 있다. 하지만 일부 스토커들에게는 이 정도의 국지적인 포스트 아포칼립스만으로는 부족하다. 그들이 원하는 것은 전 세계를 뒤덮는 종말이다."
+        }
+      }
+    },
+    {}
+  ]
+}

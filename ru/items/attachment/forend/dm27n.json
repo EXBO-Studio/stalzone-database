@@ -3,7 +3,7 @@
   "category": "attachment/forend",
   "name": {
     "type": "translation",
-    "key": "item.att.mount_riselevator.name",
+    "key": "item.att.mount_riser.name",
     "args": {},
     "lines": {
       "ru": "Повышающая RIS-планка",

@@ -4900,8 +4900,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/z4v9.json",
-    "icon": "/icons/weapon/device/z4v9.png",
+    "data": "/items/device/z4v9.json",
+    "icon": "/icons/device/z4v9.png",
     "name": {
       "type": "translation",
       "key": "item.device.dud_beluga.name",
@@ -4920,8 +4920,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/9j0l.json",
-    "icon": "/icons/weapon/device/9j0l.png",
+    "data": "/items/device/9j0l.json",
+    "icon": "/icons/device/9j0l.png",
     "name": {
       "type": "translation",
       "key": "item.device.dud_svecha.name",
@@ -4940,8 +4940,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/1gmg.json",
-    "icon": "/icons/weapon/device/1gmg.png",
+    "data": "/items/device/1gmg.json",
+    "icon": "/icons/device/1gmg.png",
     "name": {
       "type": "translation",
       "key": "item.device.dud_buryat.name",
@@ -4960,8 +4960,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/gdj6.json",
-    "icon": "/icons/weapon/device/gdj6.png",
+    "data": "/items/device/gdj6.json",
+    "icon": "/icons/device/gdj6.png",
     "name": {
       "type": "translation",
       "key": "item.device.dud_elbrus.name",
@@ -4980,8 +4980,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/gd06.json",
-    "icon": "/icons/weapon/device/gd06.png",
+    "data": "/items/device/gd06.json",
+    "icon": "/icons/device/gd06.png",
     "name": {
       "type": "translation",
       "key": "item.misc.cn1.name",
@@ -5000,8 +5000,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/z47y.json",
-    "icon": "/icons/weapon/device/z47y.png",
+    "data": "/items/device/z47y.json",
+    "icon": "/icons/device/z47y.png",
     "name": {
       "type": "translation",
       "key": "item.misc.cn1u.name",
@@ -5020,8 +5020,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/5wd1.json",
-    "icon": "/icons/weapon/device/5wd1.png",
+    "data": "/items/device/5wd1.json",
+    "icon": "/icons/device/5wd1.png",
     "name": {
       "type": "translation",
       "key": "item.misc.cn2.name",
@@ -5040,8 +5040,8 @@
     }
   },
   {
-    "data": "/items/weapon/device/yw7k.json",
-    "icon": "/icons/weapon/device/yw7k.png",
+    "data": "/items/device/yw7k.json",
+    "icon": "/icons/device/yw7k.png",
     "name": {
       "type": "translation",
       "key": "item.misc.cn2u.name",
@@ -5060,8 +5060,8 @@
     }
   },
   {
-    "data": "/items/device/device/9rkw.json",
-    "icon": "/icons/device/device/9rkw.png",
+    "data": "/items/device/9rkw.json",
+    "icon": "/icons/device/9rkw.png",
     "name": {
       "type": "translation",
       "key": "item.device.dshd_sak1.name",
@@ -5075,6 +5075,46 @@
       }
     },
     "color": "RANK_NEWBIE",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/device/151q.json",
+    "icon": "/icons/device/151q.png",
+    "name": {
+      "type": "translation",
+      "key": "item.device.dshd_sak2.name",
+      "args": {},
+      "lines": {
+        "ru": "Детектор широкого диапазона САК-2",
+        "en": "SAC-2 Wide Range Detector",
+        "es": "Detector de gran alcance SAK-2",
+        "fr": "Détecteur Longue Portée SAK-2",
+        "ko": "SAC-2 광역 탐지기"
+      }
+    },
+    "color": "RANK_VETERAN",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/device/g69g.json",
+    "icon": "/icons/device/g69g.png",
+    "name": {
+      "type": "translation",
+      "key": "item.device.dshd_sak3.name",
+      "args": {},
+      "lines": {
+        "ru": "Детектор широкого диапазона «PIONEER-3»",
+        "en": "Wide range detector \"PIONEER-3\"",
+        "es": "Detector de gran alcance \"PIONERO-3\"",
+        "fr": "Détecteur longue portée « PIONEER-3 »",
+        "ko": "광역 탐지기 [선도자-3]"
+      }
+    },
+    "color": "RANK_MASTER",
     "status": {
       "state": "PERSONAL_ON_USE"
     }
@@ -11240,6 +11280,26 @@
     }
   },
   {
+    "data": "/items/grenade/96qo0.json",
+    "icon": "/icons/grenade/96qo0.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.homemade.name",
+      "args": {},
+      "lines": {
+        "ru": "Кустарная граната",
+        "en": "Jury-Rigged Grenade",
+        "es": "Granada improvisada",
+        "fr": "Grenade de Fortune",
+        "ko": "임시방편용 수류탄"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
     "data": "/items/grenade/1r0y6.json",
     "icon": "/icons/grenade/1r0y6.png",
     "name": {
@@ -11272,6 +11332,246 @@
         "es": "Granada aturdidora hecha a mano",
         "fr": "Grenade Flashbang Artisanale",
         "ko": "사제 섬광탄"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/zzgn2.json",
+    "icon": "/icons/grenade/zzgn2.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.vog25_crafted.name",
+      "args": {},
+      "lines": {
+        "ru": "Кустарный выстрел ВОГ-25",
+        "en": "Jury-Rigged VOG-25 Round",
+        "es": "Proyectil de VOG-25 improvisado",
+        "fr": "Cartouche VOG-25 de Fortune",
+        "ko": "임시방편용 VOG-25 탄환"
+      }
+    },
+    "color": "RANK_VETERAN",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/5lqjg.json",
+    "icon": "/icons/grenade/5lqjg.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.vog25p_crafted.name",
+      "args": {},
+      "lines": {
+        "ru": "Кустарный выстрел ВОГ-25П «Подкидыш»",
+        "en": "Jury-Rigged VOG-25P Podkidysh Round",
+        "es": "Proyectil de VOG-25P Podkidysh improvisado",
+        "fr": "Cartouche VOG-25 Podkidysh de Fortune",
+        "ko": "임시방편용 VOG-25P 포드키디쉬 유탄"
+      }
+    },
+    "color": "RANK_VETERAN",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/y316z.json",
+    "icon": "/icons/grenade/y316z.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.m381_crafted.name",
+      "args": {},
+      "lines": {
+        "ru": "Самодельный выстрел M381",
+        "en": "Handmade M381 Round",
+        "es": "Munición de M381 hecha a mano",
+        "fr": "Cartouche M381 Artisanale",
+        "ko": "사제 M381 유탄"
+      }
+    },
+    "color": "RANK_VETERAN",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/wjnyp.json",
+    "icon": "/icons/grenade/wjnyp.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.m397_crafted.name",
+      "args": {},
+      "lines": {
+        "ru": "Самодельный выстрел M397",
+        "en": "Handmade M397 Round",
+        "es": "Munición de M397 hecha a mano",
+        "fr": "Cartouche M397 Artisanale",
+        "ko": "사제 M397 유탄"
+      }
+    },
+    "color": "RANK_VETERAN",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/4qzjp.json",
+    "icon": "/icons/grenade/4qzjp.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.mini_crafted.name",
+      "args": {},
+      "lines": {
+        "ru": "Самодельная мини-граната",
+        "en": "Handmade Mini Grenade",
+        "es": "Minigranada hecha a mano",
+        "fr": "Mini grenade Artisanale",
+        "ko": "사제 초소형 수류탄"
+      }
+    },
+    "color": "RANK_NEWBIE",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/kny20.json",
+    "icon": "/icons/grenade/kny20.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.frag_crafted.name",
+      "args": {},
+      "lines": {
+        "ru": "Кустарная осколочная граната",
+        "en": "Jury-Rigged Fragmentation Grenade",
+        "es": "Granada de fragmentación improvisada",
+        "fr": "Grenade à Fragmentation de Fortune",
+        "ko": "임시방편용 파편 수류탄"
+      }
+    },
+    "color": "RANK_STALKER",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/j5pw7.json",
+    "icon": "/icons/grenade/j5pw7.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.craft_smoke.name",
+      "args": {},
+      "lines": {
+        "ru": "«Завеса»",
+        "en": "Haze",
+        "es": "Velo",
+        "fr": "Voile",
+        "ko": "장막"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/lywoj.json",
+    "icon": "/icons/grenade/lywoj.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.craft_flash.name",
+      "args": {},
+      "lines": {
+        "ru": "«Искра»",
+        "en": "Spark",
+        "es": "Chispa",
+        "fr": "Étincelle",
+        "ko": "스파크"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/rwl9g.json",
+    "icon": "/icons/grenade/rwl9g.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.craft_thunder.name",
+      "args": {},
+      "lines": {
+        "ru": "«Гром»",
+        "en": "Thunder",
+        "es": "Trueno",
+        "fr": "Tonnerre",
+        "ko": "썬더"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/0rw6d.json",
+    "icon": "/icons/grenade/0rw6d.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.craft_napalm.name",
+      "args": {},
+      "lines": {
+        "ru": "«Напалм»",
+        "en": "Napalm",
+        "es": "Napalm",
+        "fr": "Napalm",
+        "ko": "네이팜"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/n4616.json",
+    "icon": "/icons/grenade/n4616.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.craft_heal.name",
+      "args": {},
+      "lines": {
+        "ru": "«Подорожник»",
+        "en": "Plantain",
+        "es": "Plantago",
+        "fr": "Plantain",
+        "ko": "플랜테인"
+      }
+    },
+    "color": "DEFAULT",
+    "status": {
+      "state": "NONE"
+    }
+  },
+  {
+    "data": "/items/grenade/vjqvn.json",
+    "icon": "/icons/grenade/vjqvn.png",
+    "name": {
+      "type": "translation",
+      "key": "item.exp.craft_stinker.name",
+      "args": {},
+      "lines": {
+        "ru": "«Вонючка»",
+        "en": "Stinky",
+        "es": "Apestoso",
+        "fr": "Puant",
+        "ko": "악취"
       }
     },
     "color": "DEFAULT",
@@ -14460,6 +14760,26 @@
     }
   },
   {
+    "data": "/items/other/skins/6wl06.json",
+    "icon": "/icons/other/skins/6wl06.png",
+    "name": {
+      "type": "translation",
+      "key": "item.style.arm.albatros_heavy_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Йети»",
+        "en": "Yeti",
+        "es": "Yeti",
+        "fr": "« Yéti »",
+        "ko": "설인"
+      }
+    },
+    "color": "RANK_LEGEND",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/other/g4956.json",
     "icon": "/icons/other/g4956.png",
     "name": {
@@ -14892,6 +15212,26 @@
         "es": "Fogonero",
         "fr": "« Feu de camp »",
         "ko": "모닥불지기"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/g4976.json",
+    "icon": "/icons/other/g4976.png",
+    "name": {
+      "type": "translation",
+      "key": "item.style.melee.katana_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Морозная сталь»",
+        "en": "Frost Steel",
+        "es": "Acero gélido",
+        "fr": "« Acier de Givre »",
+        "ko": "서리 강철"
       }
     },
     "color": "RANK_MASTER",
@@ -16372,6 +16712,46 @@
         "es": "Vendedor de aire",
         "fr": "«Le Marchand d\u0027air»",
         "ko": "공기 판매자"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/knzvv.json",
+    "icon": "/icons/other/knzvv.png",
+    "name": {
+      "type": "translation",
+      "key": "item.style.wpn.six12_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Снежная история»",
+        "en": "Snow Story",
+        "es": "Historia de nieve",
+        "fr": "« Histoire enneigée »",
+        "ko": "설화"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/qjngk.json",
+    "icon": "/icons/other/qjngk.png",
+    "name": {
+      "type": "translation",
+      "key": "item.style.wpn.mg3_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Морозостойкий»",
+        "en": "Frostproof",
+        "es": "Resistente al frío",
+        "fr": "« Résistant au gel »",
+        "ko": "내한성"
       }
     },
     "color": "RANK_MASTER",
@@ -25120,6 +25500,206 @@
     }
   },
   {
+    "data": "/items/other/n4py3.json",
+    "icon": "/icons/other/n4py3.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.k15_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Крокодил»",
+        "en": "Croco",
+        "es": "Cocodrilo",
+        "fr": "Crocodile",
+        "ko": "크로코"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/p6r42.json",
+    "icon": "/icons/other/p6r42.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.amb17_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Сингулярность»",
+        "en": "Singularity",
+        "es": "Singularidad",
+        "fr": "Singularité",
+        "ko": "특이점"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/vjr9d.json",
+    "icon": "/icons/other/vjr9d.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.ak15_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Народное»",
+        "en": "Folk",
+        "es": "Folclore",
+        "fr": "Folklore",
+        "ko": "정든"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/dmqon.json",
+    "icon": "/icons/other/dmqon.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.sr3m_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Слоты»",
+        "en": "Slots",
+        "es": "Tragaperras",
+        "fr": "Slots",
+        "ko": "슬롯"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/2od26.json",
+    "icon": "/icons/other/2od26.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.lr300_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Блаженная охота»",
+        "en": "Blessed Harvest",
+        "es": "Caza bendecida",
+        "fr": "Moisson bienheureuse",
+        "ko": "성스러운 사냥"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/3gr7g.json",
+    "icon": "/icons/other/3gr7g.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.arx160_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Алые воды»",
+        "en": "Scarlet Waters",
+        "es": "Aguas escarlatas",
+        "fr": "Eaux écarlates",
+        "ko": "진홍빛 물결"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/7lr67.json",
+    "icon": "/icons/other/7lr67.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.honeybadger_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Крестоносец»",
+        "en": "Crusader",
+        "es": "Cruzado",
+        "fr": "Croisé",
+        "ko": "성전기사"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/6wrvy.json",
+    "icon": "/icons/other/6wrvy.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.famas_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Небесный атлас»",
+        "en": "Celestial Atlas",
+        "es": "Atlas celestial",
+        "fr": "Atlas céleste",
+        "ko": "천공의 지도"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/96mvz.json",
+    "icon": "/icons/other/96mvz.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.aug_a3_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Ядерный закат»",
+        "en": "Nuclear Sunset",
+        "es": "Ocaso nuclear",
+        "fr": "Crépuscule nucléaire",
+        "ko": "핵의 황혼"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/1rdv1.json",
+    "icon": "/icons/other/1rdv1.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.cr380_winter27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Гиена»",
+        "en": "Hyena",
+        "es": "Hiena",
+        "fr": "Hyène",
+        "ko": "하이에나"
+      }
+    },
+    "color": "RANK_LEGEND",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/weapon/submachine_gun/96mj0.json",
     "icon": "/icons/weapon/submachine_gun/96mj0.png",
     "name": {
@@ -26712,6 +27292,26 @@
         "es": "K2C1",
         "fr": "K2C1",
         "ko": "K2C1"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/submachine_gun/p6r05.json",
+    "icon": "/icons/weapon/submachine_gun/p6r05.png",
+    "name": {
+      "type": "translation",
+      "key": "item.wpn.ar57.name",
+      "args": {},
+      "lines": {
+        "ru": "«Холодный расчет»",
+        "en": "Cold Calculus",
+        "es": "Cálculo frío",
+        "fr": "« Froid calcul »",
+        "ko": "냉혹한 판단"
       }
     },
     "color": "RANK_MASTER",
@@ -28912,6 +29512,26 @@
         "es": "Magpul FMG-9",
         "fr": "Magpul FMG-9",
         "ko": "Magpul FMG-9"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/pistol/969vq.json",
+    "icon": "/icons/weapon/pistol/969vq.png",
+    "name": {
+      "type": "translation",
+      "key": "item.wpn.chiappa_rhino.name",
+      "args": {},
+      "lines": {
+        "ru": "Chiappa Rhino",
+        "en": "Chiappa Rhino",
+        "es": "Chiappa Rhino",
+        "fr": "Chiappa Rhino",
+        "ko": "키아파 트리플"
       }
     },
     "color": "RANK_MASTER",
@@ -31880,6 +32500,26 @@
     }
   },
   {
+    "data": "/items/weapon/melee/96wvq.json",
+    "icon": "/icons/weapon/melee/96wvq.png",
+    "name": {
+      "type": "translation",
+      "key": "item.melee.old_lopata.name",
+      "args": {},
+      "lines": {
+        "ru": "Старая лопата",
+        "en": "Old Shovel",
+        "es": "Pala vieja",
+        "fr": "Vieille Pelle",
+        "ko": "오래된 삽"
+      }
+    },
+    "color": "RANK_NEWBIE",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/weapon/melee/1rjvr.json",
     "icon": "/icons/weapon/melee/1rjvr.png",
     "name": {
@@ -31895,6 +32535,26 @@
       }
     },
     "color": "RANK_VETERAN",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/melee/zzlpk.json",
+    "icon": "/icons/weapon/melee/zzlpk.png",
+    "name": {
+      "type": "translation",
+      "key": "item.melee.tanto_pathfinder.name",
+      "args": {},
+      "lines": {
+        "ru": "Танто Первопроходца",
+        "en": "Trailblazer Tanto",
+        "es": "Tanto de Pioneer",
+        "fr": "Tantō du Pionnier",
+        "ko": "개척자 탄토"
+      }
+    },
+    "color": "RANK_MASTER",
     "status": {
       "state": "PERSONAL_ON_USE"
     }
@@ -32040,6 +32700,26 @@
     }
   },
   {
+    "data": "/items/weapon/melee/m0vkk.json",
+    "icon": "/icons/weapon/melee/m0vkk.png",
+    "name": {
+      "type": "translation",
+      "key": "item.melee.lopata_digger.name",
+      "args": {},
+      "lines": {
+        "ru": "«Черный копатель»",
+        "en": "Black digger",
+        "es": "Excavador negro",
+        "fr": "Digger noir",
+        "ko": "블랙 디거"
+      }
+    },
+    "color": "RANK_VETERAN",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/weapon/melee/ok9j5.json",
     "icon": "/icons/weapon/melee/ok9j5.png",
     "name": {
@@ -32072,6 +32752,46 @@
         "es": "Pétalo",
         "fr": "Pétale",
         "ko": "꽃잎"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/melee/dmv0g.json",
+    "icon": "/icons/weapon/melee/dmv0g.png",
+    "name": {
+      "type": "translation",
+      "key": "item.melee.scissors.name",
+      "args": {},
+      "lines": {
+        "ru": "Ножницы",
+        "en": "Scissors",
+        "es": "Tijeras",
+        "fr": "Ciseaux",
+        "ko": "가위"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/melee/7l569.json",
+    "icon": "/icons/weapon/melee/7l569.png",
+    "name": {
+      "type": "translation",
+      "key": "item.melee.warden.name",
+      "args": {},
+      "lines": {
+        "ru": "Нож Смотрителя",
+        "en": "Caretaker\u0027s Knife",
+        "es": "Cuchillo de Vigilante",
+        "fr": "Couteau du Surveillant",
+        "ko": "감시자의 칼"
       }
     },
     "color": "RANK_MASTER",
@@ -32800,6 +33520,26 @@
     }
   },
   {
+    "data": "/items/attachment/handgrips/y3p73.json",
+    "icon": "/icons/attachment/handgrips/y3p73.png",
+    "name": {
+      "type": "translation",
+      "key": "item.att.handgrip_typhoon.name",
+      "args": {},
+      "lines": {
+        "ru": "Рукоятка «Стальная хватка»",
+        "en": "Steel Catch Grip",
+        "es": "Empuñadura Agarre de Acero",
+        "fr": "Poignée « Prise d\u0027acier »",
+        "ko": "강철의 손아귀 손잡이"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/attachment/collimator_sights/96v5q.json",
     "icon": "/icons/attachment/collimator_sights/96v5q.png",
     "name": {
@@ -33132,6 +33872,26 @@
         "es": "Mira telescópica Steiner",
         "fr": "Viseur optique Steiner",
         "ko": "슈타이너 광학 조준경"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/attachment/collimator_sights/vjp97.json",
+    "icon": "/icons/attachment/collimator_sights/vjp97.png",
+    "name": {
+      "type": "translation",
+      "key": "item.att.scope_typhoon.name",
+      "args": {},
+      "lines": {
+        "ru": "Прицел «Зоркий глаз»",
+        "en": "Hawk Eye Sight",
+        "es": "Mira Ojo de Halcón",
+        "fr": "Viseur « Œil de lynx »",
+        "ko": "매의 눈 조준경"
       }
     },
     "color": "RANK_MASTER",
@@ -37144,7 +37904,7 @@
     "icon": "/icons/attachment/forend/dm27n.png",
     "name": {
       "type": "translation",
-      "key": "item.att.mount_riselevator.name",
+      "key": "item.att.mount_riser.name",
       "args": {},
       "lines": {
         "ru": "Повышающая RIS-планка",
@@ -47310,6 +48070,26 @@
         "es": "ARX-160 Pieza",
         "fr": "Partie d\u0027ARX-160",
         "ko": "ARX-160 부품"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_GET"
+    }
+  },
+  {
+    "data": "/items/misc/vn5g7.json",
+    "icon": "/icons/misc/vn5g7.png",
+    "name": {
+      "type": "translation",
+      "key": "item.part.marten.name",
+      "args": {},
+      "lines": {
+        "ru": "Часть экзоброни «Куница»",
+        "en": "Marten Exoarmor Part",
+        "es": "Plano de exoarmadura Marta",
+        "fr": "Partie de l\u0027exo-armure « Martre »",
+        "ko": "마튼 강화전투갑주 설계도"
       }
     },
     "color": "RANK_MASTER",

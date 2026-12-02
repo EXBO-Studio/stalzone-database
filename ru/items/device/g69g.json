@@ -1,0 +1,272 @@
+{
+  "id": "g69g",
+  "category": "device",
+  "name": {
+    "type": "translation",
+    "key": "item.device.dshd_sak3.name",
+    "args": {},
+    "lines": {
+      "ru": "Детектор широкого диапазона «PIONEER-3»",
+      "en": "Wide range detector \"PIONEER-3\"",
+      "es": "Detector de gran alcance \"PIONERO-3\"",
+      "fr": "Détecteur longue portée « PIONEER-3 »",
+      "ko": "광역 탐지기 [선도자-3]"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.device",
+            "args": {},
+            "lines": {
+              "ru": "Устройства",
+              "en": "Devices",
+              "es": "Dispositivos",
+              "fr": "Appareils",
+              "ko": "장치"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 1.25,
+          "formatted": {
+            "value": {
+              "ru": "1,25 кг",
+              "en": "1.25 kg",
+              "es": "1,25 kg",
+              "fr": "1,25 kg",
+              "ko": "1.25 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.durability",
+            "args": {},
+            "lines": {
+              "ru": "Прочность",
+              "en": "Durability",
+              "es": "Durabilidad",
+              "fr": "Durabilité",
+              "ko": "내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.energy",
+            "args": {},
+            "lines": {
+              "ru": "Заряд",
+              "en": "Charge",
+              "es": "Carga",
+              "fr": "Charge",
+              "ko": "충전"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.energy_value",
+            "args": {
+              "currentEnergy": "1950.0",
+              "maxEnergy": "1950.0",
+              "energy": "100.0"
+            },
+            "lines": {
+              "ru": "1950/1 950 mAh (100%)",
+              "en": "1950/1,950 mAh (100%)",
+              "es": "1950/1.950 mAh (100 %)",
+              "fr": "1950/1 950 mAh (100 %)",
+              "ko": "1950/1,950 mAh (100%)"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.scan_range",
+            "args": {},
+            "lines": {
+              "ru": "Радиус сканирования",
+              "en": "Scan range",
+              "es": "Alcance del escaneo",
+              "fr": "Portée du scan",
+              "ko": "스캔 범위"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.scan_range.format",
+            "args": {
+              "range": "275"
+            },
+            "lines": {
+              "ru": "275 м",
+              "en": "275m",
+              "es": "275m",
+              "fr": "275m",
+              "ko": "275m"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.scan_energy_consuming",
+            "args": {},
+            "lines": {
+              "ru": "Потреб. энергии",
+              "en": "Energy consumption",
+              "es": "Consumo de energía",
+              "fr": "Consommation d\u0027énergie",
+              "ko": "에너지 소모량"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.scan_energy_consuming.format",
+            "args": {
+              "energyConsuming": "150"
+            },
+            "lines": {
+              "ru": "150 mAh",
+              "en": "150 mAh",
+              "es": "150 mAh",
+              "fr": "150 m Ah",
+              "ko": "150 mAh"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.device.dshd_sak3.description",
+        "args": {},
+        "lines": {
+          "ru": "Сканеры линейки ZIVCAS PIONEER созданы на основе легендарных сканеров САК. Модель PIONEER-3 представляет собой значительное усовершенствование столь популярной модели САК-2. Инженеры корпорации ZIVCAS использовали новейшие полимеры и компоненты, что позволило многократно повысить прочность корпуса. Благодаря инновационным разработкам инженеров, PIONEER-3 сочетает в себе высокую точность и расширенный диапазон частот, что обеспечивает сверхбыстрое обнаружение и анализ сигналов. Помимо технологических усовершенствований, корпорация обновила интерфейс устройства, чтобы сделать его интуитивнее. Данный сканер был создан для внутреннего пользования сотрудниками корпорации ZIVCAS и любое его использование третьими лицами будет облагаться санкциями.",
+          "en": "The ZIVCAS Pioneer series scanners are based on the legendary SAC scanners. The Pioneer-3 model is a significant improvement over the popular SAC-2 model. Engineers at the ZIVCAS corporation utilized the latest polymers and components, which allowed for a significant increase in the durability of the casing. Thanks to the innovative developments of the engineers, the Pioneer-3 combines high accuracy and an expanded frequency range, providing ultra-fast detection and analysis of signals. In addition to technological enhancements, the corporation updated the device interface to make it more intuitive. This scanner was created for internal use by ZIVCAS corporation employees, and any use by third parties will be subject to sanctions.",
+          "es": "Los escáneres de la serie ZIVCAS Pionero se basan en los legendarios escáneres SAK. El modelo Pionero-3 supone una mejora significativa con respecto al popular modelo SAK-2. Los ingenieros de la corporación ZIVCAS utilizaron los polímeros y componentes más modernos, lo que ha permitido aumentar considerablemente la durabilidad del casquillo. Gracias al innovador desarrollo de los ingenieros, el Pionero-3 combina una gran precisión y un mayor alcance de frecuencias, lo que proporciona una detección y un análisis de las señales extremadamente rápidos. Además de las mejoras tecnológicas, la corporación actualizó la interfaz del dispositivo para hacerla más intuitiva. Este escáner fue creado para uso interno de los empleados de la corporación ZIVCAS, y cualquier uso por parte de terceros será objeto de sanciones.",
+          "fr": "Les scanners de la série ZIVCAS PIONEER sont basés sur les mythiques scanners SAC. Le modèle Pioneer-3 constitue une amélioration significative du modèle populaire SAC-2. Les ingénieurs de la société ZIVCAS ont utilisé les derniers composants et polymères qui ont permis une amélioration significative de la durabilité du boîtier. Grâce aux développement innovants des ingénieurs, le Pioneer-3 combine grande précision et gamme de fréquences élargie, permettant une détection et une analyse ultrarapides des signaux. En plus des améliorations technologiques, la société a mis à jour l\u0027interface pour la rendre plus intuitive. Ce scanner a été conçu pour un usage interne par les employés de la société ZIVCAS, et une quelconque utilisation par n\u0027importe quelle tierce partie sera sujette à sanction.",
+          "ko": "지브카스 선도자 시리즈 스캐너는 전설적인 SAC 스캐너를 기반으로 합니다. 선도자-3 모델은 매우 인기 있는 SAC-2 모델보다 크게 개선되었습니다. 지브카스 기업의 엔지니어들은 최신 합성 섬유와 부품을 사용하여 케이싱의 내구성을 크게 향상시켰습니다. 엔지니어들의 혁신적인 개발 덕분에 선도자-3은 높은 정확도와 확장된 주파수 범위를 결합하여 신호의 초고속 탐지 및 분석을 제공합니다. 기술적인 개선뿐만 아니라 기업은 디바이스 인터페이스를 더 직관적으로 업데이트했습니다. 이 스캐너는 지브카스 기업 직원들의 내부 사용을 위해 만들어졌으며, 제3자에 의한 사용은 제재를 받게 됩니다."
+        }
+      }
+    }
+  ]
+}

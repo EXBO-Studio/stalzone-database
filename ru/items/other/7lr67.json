@@ -1,0 +1,122 @@
+{
+  "id": "7lr67",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.honeybadger_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Крестоносец»",
+      "en": "Crusader",
+      "es": "Cruzado",
+      "fr": "Croisé",
+      "ko": "성전기사"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.honeybadger_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Трофейное оружие, снятое с тела «заветовца» после стычки с «мерками».\\n\\nХотя не все члены секты Митрополита крайне религиозны, среди них есть и те, кто видит в «Завете» новый орден крестоносцев, способный отчистить не только Зону, но и весь мир.",
+          "en": "A trophy weapon taken from the body of a Covenant member after a skirmish with the Mercenaries.\\n\\nWhile not every member of the Metropolite’s sect is deeply religious, some see the Covenant as a new order of crusaders capable of cleansing not only the Zone, but the entire world.",
+          "es": "Arma capturada del cadáver de un miembro del Pacto tras un enfrentamiento con los mercenarios.\\n\\nAunque no todos los integrantes de la secta de Metropolita son profundamente religiosos, entre ellos hay quienes ven en el Pacto una nueva orden de cruzados capaz de purificar no solo la Zona, sino el mundo entero.",
+          "fr": "Arme prise comme trophée récupérée sur le corps d\u0027un membre de l\u0027Alliance après une escarmouche avec les « mercenaires ».\\n\\nBien que tous les membres de la secte du Métropolite ne soient pas extrêmement religieux, certains voient dans l\u0027Alliance un nouvel ordre de croisés capable de purifier non seulement la Zone, mais aussi le monde entier.",
+          "ko": "용병들과의 교전 후 전사한 커버넌트 신도의 시신에서 노획한 무기다.\\n\\n대주교를 따르는 신도들이 모두 독실한 신자는 아니지만, 그중에는 커버넌트를 구역뿐만 아니라 온 세상까지 정화할 새로운 십자군으로 여기는 이들도 있다."
+        }
+      }
+    },
+    {},
+    {}
+  ]
+}

@@ -262,6 +262,34 @@
           "type": "range",
           "name": {
             "type": "translation",
+            "key": "stalker.artefact_properties.factor.artefakt_heal",
+            "args": {},
+            "lines": {
+              "ru": "Периодическое лечение",
+              "en": "Periodic healing",
+              "es": "Curación periódica",
+              "fr": "Soins périodiques",
+              "ko": "지속 치유"
+            }
+          },
+          "min": 0.1768,
+          "max": 0.20799999,
+          "formatted": {
+            "value": {
+              "ru": "[+0,18%; +0,21%]",
+              "en": "[+0.18%; +0.21%]",
+              "es": "[+0,18 %; +0,21 %]",
+              "fr": "[+0,18%; +0,21%]",
+              "ko": "[+0.18%; +0.21%]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
             "key": "stalker.artefact_properties.factor.bullet_dmg_factor",
             "args": {},
             "lines": {

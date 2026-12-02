@@ -1,0 +1,210 @@
+{
+  "id": "lywoj",
+  "category": "grenade",
+  "name": {
+    "type": "translation",
+    "key": "item.exp.craft_flash.name",
+    "args": {},
+    "lines": {
+      "ru": "«Искра»",
+      "en": "Spark",
+      "es": "Chispa",
+      "fr": "Étincelle",
+      "ko": "스파크"
+    }
+  },
+  "color": "DEFAULT",
+  "status": {
+    "state": "NONE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.grenade",
+            "args": {},
+            "lines": {
+              "ru": "Гранаты",
+              "en": "Grenades",
+              "es": "Granadas",
+              "fr": "Grenades",
+              "ko": "수류탄"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 0.1,
+          "formatted": {
+            "value": {
+              "ru": "0,1 кг",
+              "en": "0.1 kg",
+              "es": "0,1 kg",
+              "fr": "0,1 kg",
+              "ko": "0.1 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "weapon.grenade.frag.stats.explosion_on_collide",
+        "args": {},
+        "lines": {
+          "ru": "Взрыв при контакте",
+          "en": "Detonation on contact",
+          "es": "Detonación por contacto",
+          "fr": "Explosion au contact",
+          "ko": "충돌 시 즉시 폭발"
+        }
+      }
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.flash.stats.info.explosion_size",
+            "args": {},
+            "lines": {
+              "ru": "Радиус действия",
+              "en": "Range",
+              "es": "Alcance",
+              "fr": "Portée",
+              "ko": "범위"
+            }
+          },
+          "value": 12.0,
+          "formatted": {
+            "value": {
+              "ru": "12 м",
+              "en": "12 m",
+              "es": "12 m",
+              "fr": "12 m",
+              "ko": "12 미터"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.flash.stats.info.flash_time",
+            "args": {},
+            "lines": {
+              "ru": "Макс. длительность ослепления",
+              "en": "Max. blindness duration",
+              "es": "Duración máx. de ceguera",
+              "fr": "Durée maximum d\u0027aveuglement",
+              "ko": "최대 실명 지속 시간"
+            }
+          },
+          "value": 3.0,
+          "formatted": {
+            "value": {
+              "ru": "3 с",
+              "en": "3 sec",
+              "es": "3 s",
+              "fr": "3 s",
+              "ko": "3초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.flash.stats.info.lifetime",
+            "args": {},
+            "lines": {
+              "ru": "Время до срабатывания",
+              "en": "Time until activation",
+              "es": "Tiempo hasta la activación",
+              "fr": "Délai d\u0027activation",
+              "ko": "활성화까지 걸리는 시간"
+            }
+          },
+          "value": 5.0,
+          "formatted": {
+            "value": {
+              "ru": "5 с",
+              "en": "5 sec",
+              "es": "5 s",
+              "fr": "5 s",
+              "ko": "5초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    }
+  ]
+}

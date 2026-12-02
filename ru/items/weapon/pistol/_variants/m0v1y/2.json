@@ -1546,14 +1546,14 @@
               },
               "value": {
                 "type": "translation",
-                "key": "core.tooltip.stat_format.no",
+                "key": "core.tooltip.stat_format.yes",
                 "args": {},
                 "lines": {
-                  "ru": "Нет",
-                  "en": "No",
-                  "es": "No",
-                  "fr": "Non",
-                  "ko": "아니요"
+                  "ru": "Да",
+                  "en": "Yes",
+                  "es": "Sí",
+                  "fr": "Oui",
+                  "ko": "예"
                 }
               }
             },

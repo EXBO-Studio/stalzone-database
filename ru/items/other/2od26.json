@@ -1,0 +1,122 @@
+{
+  "id": "2od26",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.lr300_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Блаженная охота»",
+      "en": "Blessed Harvest",
+      "es": "Caza bendecida",
+      "fr": "Moisson bienheureuse",
+      "ko": "성스러운 사냥"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.lr300_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "По словам мастера, сделавшего эту модификацию, за свою жизнь в Зоне по-настоящему он пугался лишь однажды. В январе 2021 года, когда Зов только набирал обороты, механик попал под гон мутантов. Но действительно страшными были не орды кабанов, собак и гончих, а один единственный человек, что шел между ними. Шел настолько спокойно, что было ясно — мутанты его не тронут.",
+          "en": "According to the craftsman who made this modification, he has only ever been truly frightened once in all his years in the Zone. In January 2021, when Call was just beginning to gain momentum, the mechanic got caught in a mutant stampede. But what truly terrified him was not the hordes of boars, dogs, and hounds—it was a single person walking among them. He moved so calmly that it was clear the mutants would not touch him.",
+          "es": "Según el artesano que realizó esta modificación, en toda su vida en la Zona solo sintió verdadero miedo una vez. Fue en enero de 2021, cuando la Llamada apenas empezaba a cobrar fuerza y el mecánico se vio atrapado en una estampida de mutantes. Pero lo realmente aterrador no eran las hordas de jabalíes, perros y sabuesos, sino un único hombre que caminaba entre ellos. Avanzaba con tanta tranquilidad que estaba claro que los mutantes no le harían ningún daño.",
+          "fr": "Selon le mécanicien qui a réalisé cette modification, au cours de sa vie dans la Zone, il n\u0027a vraiment eu peur qu\u0027une seule fois. En janvier 2021, alors que l\u0027Appel commençait tout juste à prendre de l\u0027ampleur, le mécanicien s\u0027est retrouvé pris dans une charge de mutants. Mais ce qui était vraiment terrifiant, ce n\u0027étaient pas les hordes de sangliers, de chiens et de chiens de chasse, mais un homme unique qui avançait parmi eux. Il avançait avec un tel calme qu\u0027il était évident que les mutants ne le toucheraient pas.",
+          "ko": "이 개조 작업을 맡은 장인의 말에 따르면, 구역에서 살아오면서 진심으로 두려움을 느낀 건 단 한 번뿐이었다고 한다. 2021년 1월, 부름이 한창 기세를 올리던 시절, 그는 돌연변이들의 대이동에 휘말렸다. 하지만 정말 무서웠던 건 멧돼지와 개, 사냥개 떼가 아니었다. 그들 사이를 걸어가던 단 한 사람이었다. 너무나도 태연하게 걸어가는 모습에 돌연변이들이 그를 건드리지 않을 거라는 사실을 단번에 알 수 있었다."
+        }
+      }
+    },
+    {},
+    {}
+  ]
+}

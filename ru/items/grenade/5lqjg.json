@@ -1,0 +1,338 @@
+{
+  "id": "5lqjg",
+  "category": "grenade",
+  "name": {
+    "type": "translation",
+    "key": "item.exp.vog25p_crafted.name",
+    "args": {},
+    "lines": {
+      "ru": "Кустарный выстрел ВОГ-25П «Подкидыш»",
+      "en": "Jury-Rigged VOG-25P Podkidysh Round",
+      "es": "Proyectil de VOG-25P Podkidysh improvisado",
+      "fr": "Cartouche VOG-25 Podkidysh de Fortune",
+      "ko": "임시방편용 VOG-25P 포드키디쉬 유탄"
+    }
+  },
+  "color": "RANK_VETERAN",
+  "status": {
+    "state": "NONE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.veteran",
+            "args": {},
+            "lines": {
+              "ru": "Ветеран",
+              "en": "Veteran",
+              "es": "Veterano",
+              "fr": "Vétéran",
+              "ko": "베테랑"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.grenade",
+            "args": {},
+            "lines": {
+              "ru": "Гранаты",
+              "en": "Grenades",
+              "es": "Granadas",
+              "fr": "Grenades",
+              "ko": "수류탄"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 0.1,
+          "formatted": {
+            "value": {
+              "ru": "0,1 кг",
+              "en": "0.1 kg",
+              "es": "0,1 kg",
+              "fr": "0,1 kg",
+              "ko": "0.1 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "weapon.grenade.frag.stats.explosion_on_collide",
+        "args": {},
+        "lines": {
+          "ru": "Взрыв при контакте",
+          "en": "Detonation on contact",
+          "es": "Detonación por contacto",
+          "fr": "Explosion au contact",
+          "ko": "충돌 시 즉시 폭발"
+        }
+      }
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.frag.stats.info.explosion_strength",
+            "args": {},
+            "lines": {
+              "ru": "Урон в центре",
+              "en": "Damage at center",
+              "es": "Daño en el centro",
+              "fr": "Dégâts au centre",
+              "ko": "중심부 피해"
+            }
+          },
+          "value": 168.0,
+          "formatted": {
+            "value": {
+              "ru": "168 ед",
+              "en": "168 unit(s)",
+              "es": "168 unidad(es)",
+              "fr": "168 unité(s)",
+              "ko": "168 유닛"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.frag.stats.info.explosion_strength_min",
+            "args": {},
+            "lines": {
+              "ru": "Минимальный урон",
+              "en": "Minimum damage",
+              "es": "Daño mínimo",
+              "fr": "Dégâts minimums",
+              "ko": "최소 피해"
+            }
+          },
+          "value": 112.0,
+          "formatted": {
+            "value": {
+              "ru": "112 ед",
+              "en": "112 unit(s)",
+              "es": "112 unidad(es)",
+              "fr": "112 unité(s)",
+              "ko": "112 유닛"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.frag.stats.info.stopping_power",
+            "args": {},
+            "lines": {
+              "ru": "Останавливающее действие",
+              "en": "Stopping power",
+              "es": "Poder de parada",
+              "fr": "Pouvoir d\u0027arrêt",
+              "ko": "저지력"
+            }
+          },
+          "value": 75.0,
+          "formatted": {
+            "value": {
+              "ru": "75",
+              "en": "75",
+              "es": "75",
+              "fr": "75",
+              "ko": "75"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.frag.stats.info.lifetime",
+            "args": {},
+            "lines": {
+              "ru": "Время до взрыва",
+              "en": "Time until detonation",
+              "es": "Tiempo hasta la detonación",
+              "fr": "Temps avant explosion",
+              "ko": "폭발까지 걸리는 시간"
+            }
+          },
+          "value": 8.0,
+          "formatted": {
+            "value": {
+              "ru": "8 с",
+              "en": "8 sec",
+              "es": "8 s",
+              "fr": "8 s",
+              "ko": "8초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.frag.stats.info.explosion_size",
+            "args": {},
+            "lines": {
+              "ru": "Радиус поражения",
+              "en": "Damage range",
+              "es": "Alcance del daño",
+              "fr": "Portée des dégâts",
+              "ko": "피해 범위"
+            }
+          },
+          "value": 6.0,
+          "formatted": {
+            "value": {
+              "ru": "6 м",
+              "en": "6 m",
+              "es": "6 m",
+              "fr": "6 m",
+              "ko": "6 미터"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.frag.stats.info.explosion_activation_time",
+            "args": {},
+            "lines": {
+              "ru": "Задержка взрывателя",
+              "en": "Fuse time",
+              "es": "Tiempo del detonador",
+              "fr": "Temps de combustion",
+              "ko": "신관 시간"
+            }
+          },
+          "value": 0.25,
+          "formatted": {
+            "value": {
+              "ru": "0,25 с",
+              "en": "0.25 sec",
+              "es": "0,25 s",
+              "fr": "0,25 s",
+              "ko": "0.25초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {},
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.exp.vog25p.description",
+        "args": {},
+        "lines": {
+          "ru": "Осколочный боеприпас для гранатомета ГП-25 «Костер». При попадании подпрыгивает, увеличивая зону поражения осколками.",
+          "en": "A fragmentation round for the GP-25 Kostyor grenade launcher. It bounces when it lands, increasing the area damaged by the fragments.",
+          "es": "Un proyectil de fragmentación para el lanzagranadas GP-25 Kostyor. Rebota al caer, lo que aumenta la zona dañada por los fragmentos.",
+          "fr": "Une cartouche à fragmentation pour le lance-grenades GP-25 Kostyor. Elle rebondit à l\u0027impact, augmentant la zone de dégâts des fragments.",
+          "ko": "GP-25 코스티어 유탄 발사기에 사용하는 파편성 유탄이다. 땅에 떨어지면 튕겨올라서 파편 피해 범위가 더욱 넓어진다."
+        }
+      }
+    }
+  ]
+}

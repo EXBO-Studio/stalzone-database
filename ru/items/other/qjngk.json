@@ -1,0 +1,121 @@
+{
+  "id": "qjngk",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.style.wpn.mg3_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Морозостойкий»",
+      "en": "Frostproof",
+      "es": "Resistente al frío",
+      "fr": "« Résistant au gel »",
+      "ko": "내한성"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_style",
+            "args": {},
+            "lines": {
+              "ru": "Облик оружия",
+              "en": "Weapon Style",
+              "es": "Estilo de armas",
+              "fr": "Style d\u0027arme",
+              "ko": "무기 외형"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.style.wpn.mg3_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Зимой особенно важно, чтобы металлические элементы оружия не прилипали к чему попало. Когда заканчивается изолента, в ход идут бинты, тряпки и все, что есть под рукой. Один сталкер настолько увлекся этим занятием, что в итоге обмотал почти весь пулемет. Руки и вправду не мерзнут, хотя перезарядка стала немного неудобной.",
+          "en": "In winter, it’s especially important to keep the metal parts of your weapon from sticking to just about anything. When you run out of electrical tape, you make do with bandages, rags, and whatever else is on hand. One stalker got so carried away that he ended up wrapping almost the entire machine gun. His hands really don’t get cold—but reloading has become a bit awkward.",
+          "es": "En invierno, es especialmente importante evitar que las partes metálicas de las armas se queden pegadas a cualquier cosa. Cuando se acaba la cinta aislante, se recurre a vendas, trapos y cualquier cosa que se tenga a mano. Un acechador se entusiasmó tanto con esta tarea que acabó envolviendo casi toda la ametralladora. Es cierto que ahora no se le enfrían las manos, aunque recargar el arma se ha vuelto un poco incómodo.",
+          "fr": "En hiver, il faut surtout éviter que les parties métalliques des armes ne restent collées à tout ce qu\u0027elles touchent. Quand il n\u0027y a plus de ruban isolant, on se rabat sur des bandages, des chiffons et tout ce qui tombe sous la main. Un stalker s\u0027est tellement pris au jeu qu\u0027il a fini par emballer presque toute sa mitrailleuse. Au moins, il n\u0027a plus froid aux mains, même si le rechargement est devenu un peu compliqué.",
+          "ko": "겨울철에는 총기의 금속 부품이 주변 물체에 달라붙지 않도록 특히 주의해야 한다. 절연 테이프가 떨어지면 붕대나 천 조각 등 손에 잡히는 건 뭐든 사용하게 된다. 한 스토커는 이 작업에 너무 열중한 나머지 결국 기관총 거의 전체를 감아버렸다. 덕분에 손이 시릴 일은 없어졌지만, 재장전이 조금 불편해졌다고 한다."
+        }
+      }
+    },
+    {}
+  ]
+}

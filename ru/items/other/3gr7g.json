@@ -1,0 +1,122 @@
+{
+  "id": "3gr7g",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.arx160_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Алые воды»",
+      "en": "Scarlet Waters",
+      "es": "Aguas escarlatas",
+      "fr": "Eaux écarlates",
+      "ko": "진홍빛 물결"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.arx160_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Хотя в водоемах Зоны вряд ли бы уместилась акула, способная съесть человека, некоторые ученые считают, что в этих водах может водиться что-то гораздо хуже.",
+          "en": "Although the Zone’s bodies of water are unlikely to hold a shark large enough to eat a person, some scientists believe something far worse may lurk in those waters.",
+          "es": "Aunque es poco probable que en las masas de agua de la Zona quepa un tiburón capaz de devorar a una persona, algunos científicos creen que en esas aguas podría habitar algo mucho peor.",
+          "fr": "Bien qu\u0027un requin capable de dévorer un être humain ait peu de chances de tenir dans les étendues d\u0027eau de la Zone, certains scientifiques estiment que ces eaux pourraient abriter quelque chose de bien pire.",
+          "ko": "구역의 저수지에는 사람을 통째로 삼킬 만큼 거대한 상어가 살기엔 공간이 부족할 것이다. 하지만 일부 학자들은 이곳의 물속에 상어보다 훨씬 더 끔찍한 무언가가 살고 있을지도 모른다고 생각한다."
+        }
+      }
+    },
+    {},
+    {}
+  ]
+}

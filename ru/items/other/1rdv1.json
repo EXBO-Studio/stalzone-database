@@ -1,0 +1,121 @@
+{
+  "id": "1rdv1",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.cr380_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Гиена»",
+      "en": "Hyena",
+      "es": "Hiena",
+      "fr": "Hyène",
+      "ko": "하이에나"
+    }
+  },
+  "color": "RANK_LEGEND",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.legend",
+            "args": {},
+            "lines": {
+              "ru": "Легенда",
+              "en": "Legend",
+              "es": "Leyenda",
+              "fr": "Légende",
+              "ko": "전설"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.cr380_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "За некоторое оружие не жалко продать и целый мир.",
+          "en": "Some weapons are worth selling the whole world for.",
+          "es": "Hay armas por las que merece la pena vender hasta un mundo entero.",
+          "fr": "Pour certaines armes, on ne rechigne pas à vendre le monde entier.",
+          "ko": "어떤 무기는 세상 하나와도 바꿀 만한 가치가 있다."
+        }
+      }
+    },
+    {}
+  ]
+}

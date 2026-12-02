@@ -262,6 +262,34 @@
           "type": "range",
           "name": {
             "type": "translation",
+            "key": "stalker.artefact_properties.factor.health_bonus",
+            "args": {},
+            "lines": {
+              "ru": "Живучесть",
+              "en": "Vitality",
+              "es": "Vitalidad",
+              "fr": "Vitalité",
+              "ko": "생명력"
+            }
+          },
+          "min": 0.3604,
+          "max": 0.424,
+          "formatted": {
+            "value": {
+              "ru": "[+0,36%; +0,42%]",
+              "en": "[+0.36%; +0.42%]",
+              "es": "[+0,36 %; +0,42 %]",
+              "fr": "[+0,36%; +0,42%]",
+              "ko": "[+0.36%; +0.42%]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
             "key": "stalker.artefact_properties.factor.max_weight_bonus",
             "args": {},
             "lines": {

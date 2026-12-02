@@ -1,0 +1,327 @@
+{
+  "id": "gd06",
+  "category": "device",
+  "name": {
+    "type": "translation",
+    "key": "item.misc.cn1.name",
+    "args": {},
+    "lines": {
+      "ru": "СН-1 «Блин»",
+      "en": "SN-1 Pancake",
+      "es": "SN-1 Tortita",
+      "fr": "Crêpe SN-1",
+      "ko": "SN-1 팬케이크"
+    }
+  },
+  "color": "DEFAULT",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.device",
+            "args": {},
+            "lines": {
+              "ru": "Устройства",
+              "en": "Devices",
+              "es": "Dispositivos",
+              "fr": "Appareils",
+              "ko": "장치"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "weapon.tooltip.weapon.info.weapon_type",
+            "args": {},
+            "lines": {
+              "ru": "Тип",
+              "en": "Type",
+              "es": "Tipo",
+              "fr": "Type",
+              "ko": "종류"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "weapon.tooltip.weapon.info.weapon_type.secondary",
+            "args": {},
+            "lines": {
+              "ru": "Вторичное оружие",
+              "en": "Secondary Weapon",
+              "es": "Arma secundaria",
+              "fr": "Arme secondaire",
+              "ko": "보조 무기"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 3.0,
+          "formatted": {
+            "value": {
+              "ru": "3 кг",
+              "en": "3 kg",
+              "es": "3 kg",
+              "fr": "3 kg",
+              "ko": "3 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.durability",
+            "args": {},
+            "lines": {
+              "ru": "Прочность",
+              "en": "Durability",
+              "es": "Durabilidad",
+              "fr": "Durabilité",
+              "ko": "내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.max_durability",
+            "args": {},
+            "lines": {
+              "ru": "Макс. прочность",
+              "en": "Max. durability",
+              "es": "Durabilidad máx.",
+              "fr": "Durabilité Max.",
+              "ko": "최대 내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.gauge_meter_stat.metal_detector.info.charge",
+            "args": {},
+            "lines": {
+              "ru": "Заряд",
+              "en": "Charge",
+              "es": "Carga",
+              "fr": "Charge",
+              "ko": "충전"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.gauge_meter_stat.metal_detector.info.passive_scan_radius",
+            "args": {},
+            "lines": {
+              "ru": "Пассивная дальность",
+              "en": "Passive range",
+              "es": "Alcance pasivo",
+              "fr": "Portée passive",
+              "ko": "패시브 범위"
+            }
+          },
+          "value": 25.0,
+          "formatted": {
+            "value": {
+              "ru": "25 м",
+              "en": "25 m",
+              "es": "25 m",
+              "fr": "25 m",
+              "ko": "25 미터"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.gauge_meter_stat.metal_detector.info.active_scan_radius",
+            "args": {},
+            "lines": {
+              "ru": "Активная дальность",
+              "en": "Active range",
+              "es": "Alcance activo",
+              "fr": "Portée active",
+              "ko": "액티브 범위"
+            }
+          },
+          "value": 10.0,
+          "formatted": {
+            "value": {
+              "ru": "10 м",
+              "en": "10 m",
+              "es": "10 m",
+              "fr": "10 m",
+              "ko": "10 미터"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.gauge_meter_stat.metal_detector.info.active_scan_angle",
+            "args": {},
+            "lines": {
+              "ru": "Угол сканирования",
+              "en": "Scanning angle",
+              "es": "Ángulo de escaneo",
+              "fr": "Angle de scan",
+              "ko": "스캔 각도"
+            }
+          },
+          "value": 60.0,
+          "formatted": {
+            "value": {
+              "ru": "60°",
+              "en": "60°",
+              "es": "60°",
+              "fr": "60°",
+              "ko": "60°"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.misc.cn1.description",
+        "args": {},
+        "lines": {
+          "ru": "Стандартное потребление заряда.",
+          "en": "Standard charge usage.",
+          "es": "Uso de carga estándar.",
+          "fr": "Utilisation de la charge standard.",
+          "ko": "표준 배터리 소모."
+        }
+      }
+    }
+  ]
+}

@@ -318,6 +318,34 @@
           "type": "range",
           "name": {
             "type": "translation",
+            "key": "stalker.artefact_properties.factor.bullet_dmg_factor",
+            "args": {},
+            "lines": {
+              "ru": "Пулестойкость",
+              "en": "Bullet resistance",
+              "es": "Resistencia a las balas",
+              "fr": "Résistance aux balles",
+              "ko": "총탄 저항율"
+            }
+          },
+          "min": 3.5700004,
+          "max": 4.2000003,
+          "formatted": {
+            "value": {
+              "ru": "[+3,57; +4,2]",
+              "en": "[+3.57; +4.2]",
+              "es": "[+3,57; +4,2]",
+              "fr": "[+3,57; +4,2]",
+              "ko": "[+3.57; +4.2]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
             "key": "stalker.artefact_properties.factor.radiation_accumulation",
             "args": {},
             "lines": {

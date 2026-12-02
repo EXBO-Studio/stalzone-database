@@ -123,14 +123,14 @@
           "type": "text",
           "text": {
             "type": "translation",
-            "key": "weapon.tooltip.bullet.low_penetration",
+            "key": "weapon.tooltip.bullet.high_penetration",
             "args": {},
             "lines": {
-              "ru": "Низкая пробиваемость",
-              "en": "Low penetration",
-              "es": "Penetración baja",
-              "fr": "Faible pénétration",
-              "ko": "낮은 관통력"
+              "ru": "Высокая пробиваемость",
+              "en": "High penetration",
+              "es": "Penetración alta",
+              "fr": "Forte pénétration",
+              "ko": "높은 관통력"
             }
           }
         }
@@ -193,14 +193,14 @@
               "ko": "방어구 관통력"
             }
           },
-          "value": 10.0,
+          "value": 16.5,
           "formatted": {
             "value": {
-              "ru": "+10%",
-              "en": "+10%",
-              "es": "+10 %",
-              "fr": "+10%",
-              "ko": "+10%"
+              "ru": "+16,5%",
+              "en": "+16.5%",
+              "es": "+16,5 %",
+              "fr": "+16,5%",
+              "ko": "+16.5%"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"
@@ -220,14 +220,14 @@
               "ko": "출혈"
             }
           },
-          "value": 1.0,
+          "value": 5.0,
           "formatted": {
             "value": {
-              "ru": "+1%",
-              "en": "+1%",
-              "es": "+1 %",
-              "fr": "+1%",
-              "ko": "+1%"
+              "ru": "+5%",
+              "en": "+5%",
+              "es": "+5 %",
+              "fr": "+5%",
+              "ko": "+5%"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"
@@ -247,14 +247,14 @@
               "ko": "저지력"
             }
           },
-          "value": 39.999996,
+          "value": 65.0,
           "formatted": {
             "value": {
-              "ru": "+40",
-              "en": "+40",
-              "es": "+40",
-              "fr": "+40",
-              "ko": "+40"
+              "ru": "+65",
+              "en": "+65",
+              "es": "+65",
+              "fr": "+65",
+              "ko": "+65"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"

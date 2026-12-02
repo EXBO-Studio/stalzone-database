@@ -15538,5 +15538,173 @@
       }
     },
     "points": 0
+  },
+  {
+    "id": "bad_joker",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.bad_joker.title",
+      "args": {},
+      "lines": {
+        "ru": "Так себе шутник",
+        "en": "Not Much Of A Comedian",
+        "es": "Menudo bromista",
+        "fr": "Pas très drôle.",
+        "ko": "영 재미없는 농담꾼"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.bad_joker.desc",
+      "args": {},
+      "lines": {
+        "ru": "Ну и зачем ты это ляпнул?!",
+        "en": "Why the hell did you say that?!",
+        "es": "¡¿Y para qué tenías que soltar eso?!",
+        "fr": "Mais pourquoi est-ce que tu as sorti ça ?!",
+        "ko": "아니, 그걸 대체 왜 지껄인 거야?!"
+      }
+    },
+    "points": 10
+  },
+  {
+    "id": "chernobyl_witcher",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.chernobyl_witcher.title",
+      "args": {},
+      "lines": {
+        "ru": "Чернобыльский ведьмак",
+        "en": "Chernobyl Witcher",
+        "es": "El brujo de Chernóbil",
+        "fr": "Sorceleur de Tchernobyl",
+        "ko": "체르노빌의 위쳐"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.chernobyl_witcher.desc",
+      "args": {},
+      "lines": {
+        "ru": "«Приемник» есть «Приемник». Если мне предлагают выбирать между группировками, я предпочту не выбирать вовсе.",
+        "en": "\"Receiver\" is \"Receiver.\" If I\u0027m asked to choose between factions, I\u0027d rather not choose at all.",
+        "es": "Receptor es Receptor. Si me dan a elegir entre facciones, prefiero no elegir ninguna.",
+        "fr": "«Le Récepteur» reste « Le Récepteur ». Si l’on me propose de choisir entre des factions, je préférerai ne pas choisir du tout.",
+        "ko": "\u0027수신기\u0027는 그저 \u0027수신기\u0027일 뿐이다. 진영 중 하나를 선택하라고 한다면, 차라리 아무것도 선택하지 않겠다."
+      }
+    },
+    "points": 10
+  },
+  {
+    "id": "promising",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.promising.title",
+      "args": {},
+      "lines": {
+        "ru": "Перспективный",
+        "en": "Promising",
+        "es": "Prometedor",
+        "fr": "Prometteur",
+        "ko": "유망주"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.promising.desc",
+      "args": {},
+      "lines": {
+        "ru": "Вместо того, чтобы дождаться, пока третья сторона стравит группировки, я выбрал действовать и спас их.",
+        "en": "Rather than wait for a third party to turn the factions against each other, I chose to take action and save them.",
+        "es": "En lugar de esperar a que un tercero enfrentara a las facciones entre sí, decidí actuar y las salvé.",
+        "fr": "Au lieu d’attendre qu’un tiers monte les factions les unes contre les autres, j’ai choisi d’agir et de les sauver.",
+        "ko": "제3자가 진영끼리 서로 싸우게 만들 때까지 기다리는 대신, 직접 나서서 진영들을 구하기로 했다."
+      }
+    },
+    "points": 10
+  },
+  {
+    "id": "clear_type",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.clear_type.title",
+      "args": {},
+      "lines": {
+        "ru": "Четкий тип",
+        "en": "Cool Guy",
+        "es": "Un tío legal",
+        "fr": "Type cool",
+        "ko": "멋진 녀석"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.clear_type.desc",
+      "args": {},
+      "lines": {
+        "ru": "Я спас нормальных мужиков из северных группировок от провокации конкретного такого трепла.",
+        "en": "I saved the decent guys from the northern factions from being manipulated by one hell of a loudmouth.",
+        "es": "Salvé a los buenos tipos de las facciones del norte de la provocación de un bocazas de mucho cuidado.",
+        "fr": "J’ai sauvé des gars normaux des groupes du Nord d’une provocation de la part d’un sacré beau parleur.",
+        "ko": "북부 진영의 괜찮은 사내들이 그런 허풍쟁이의 도발에 휘말리지 않도록 구해 줬다."
+      }
+    },
+    "points": 10
+  },
+  {
+    "id": "shady_type",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.shady_type.title",
+      "args": {},
+      "lines": {
+        "ru": "Мутный тип",
+        "en": "Shady Guy",
+        "es": "Un tío turbio",
+        "fr": "C\u0027est un type louche.",
+        "ko": "수상쩍은 녀석"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.shady_type.desc",
+      "args": {},
+      "lines": {
+        "ru": "Я выбрал не вмешиваться в рамсы мужиков из группировок и забрать «Приемник», когда все уляжется.",
+        "en": "I stayed out of the factions\u0027 squabbles and chose to claim the \"Receiver\" once things settled down.",
+        "es": "Decidí no meterme en los líos de los tipos de las facciones y recoger el Receptor cuando se calmaran las cosas.",
+        "fr": "J’ai choisi de ne pas intervenir dans la querelle entre les types des factions et de récupérer le « Récepteur » une fois que tout se sera calmé.",
+        "ko": "진영 녀석들끼리 벌이는 싸움에는 끼어들지 않고, 모든 일이 잠잠해진 뒤 \u0027수신기\u0027를 챙기기로 했다."
+      }
+    },
+    "points": 10
+  },
+  {
+    "id": "riddle_solver",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.riddle_solver.title",
+      "args": {},
+      "lines": {
+        "ru": "Разгадочник",
+        "en": "Puzzle Solver",
+        "es": "Maestro de los acertijos",
+        "fr": "Déchiffreur",
+        "ko": "수수께끼 해결사"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.riddle_solver.desc",
+      "args": {},
+      "lines": {
+        "ru": "Решил загадки Каа и даже не пришлось никуда бегать.",
+        "en": "Solved Kaa\u0027s riddles without even having to go anywhere.",
+        "es": "Resolví los acertijos de Kaa sin tener siquiera que ir de un lado para otro.",
+        "fr": "J’ai résolu les énigmes de Kaa sans même avoir besoin de courir partout.",
+        "ko": "카아의 수수께끼를 풀었으며, 이리저리 뛰어다닐 필요도 없었다."
+      }
+    },
+    "points": 10
   }
 ]

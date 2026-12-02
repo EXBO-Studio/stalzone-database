@@ -1,0 +1,1796 @@
+{
+  "id": "y3p73",
+  "category": "attachment/handgrips",
+  "name": {
+    "type": "translation",
+    "key": "item.att.handgrip_typhoon.name",
+    "args": {},
+    "lines": {
+      "ru": "Рукоятка «Стальная хватка»",
+      "en": "Steel Catch Grip",
+      "es": "Empuñadura Agarre de Acero",
+      "fr": "Poignée « Prise d\u0027acier »",
+      "ko": "강철의 손아귀 손잡이"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.handgrips",
+            "args": {},
+            "lines": {
+              "ru": "Рукоятки",
+              "en": "Handles",
+              "es": "Empuñaduras",
+              "fr": "Poignées",
+              "ko": "핸들"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 0.14,
+          "formatted": {
+            "value": {
+              "ru": "0,14 кг",
+              "en": "0.14 kg",
+              "es": "0,14 kg",
+              "fr": "0,14 kg",
+              "ko": "0.14 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.stat_factor.horizontal_recoil",
+            "args": {},
+            "lines": {
+              "ru": "Гориз. отдача",
+              "en": "Horizontal recoil",
+              "es": "Retroceso horizontal",
+              "fr": "Recul horizontal",
+              "ko": "수평 반동"
+            }
+          },
+          "value": -4.500002,
+          "formatted": {
+            "value": {
+              "ru": "-4,5%",
+              "en": "-4.5%",
+              "es": "-4,5 %",
+              "fr": "-4,5%",
+              "ko": "-4.5%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.stat_factor.recoil_gain",
+            "args": {},
+            "lines": {
+              "ru": "Нарастание отдачи",
+              "en": "Recoil buildup",
+              "es": "Acumulación de retroceso",
+              "fr": "Accumulation du recul",
+              "ko": "반동 누적"
+            }
+          },
+          "value": -30.000002,
+          "formatted": {
+            "value": {
+              "ru": "-30%",
+              "en": "-30%",
+              "es": "-30 %",
+              "fr": "-30%",
+              "ko": "-30%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.stat_factor.aiming_speed_modifier",
+            "args": {},
+            "lines": {
+              "ru": "Скорость в прицеливании",
+              "en": "Aiming Movement Speed",
+              "es": "Velocidad de apuntado",
+              "fr": "Vitesse de visée",
+              "ko": "조준 속도"
+            }
+          },
+          "value": 4.999995,
+          "formatted": {
+            "value": {
+              "ru": "+5%",
+              "en": "+5%",
+              "es": "+5 %",
+              "fr": "+5%",
+              "ko": "+5%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.stat_factor.shoot_factor_decrement",
+            "args": {},
+            "lines": {
+              "ru": "Стабилизация",
+              "en": "Stabilization",
+              "es": "Estabilización",
+              "fr": "Stabilisation",
+              "ko": "안정성"
+            }
+          },
+          "value": 19.999743,
+          "formatted": {
+            "value": {
+              "ru": "+20%",
+              "en": "+20%",
+              "es": "+20 %",
+              "fr": "+20%",
+              "ko": "+20%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.att.handgrip_typhoon.description",
+        "args": {},
+        "lines": {
+          "ru": "В «Тайфуне» привыкли полагаться не только на технологии, но и на удобство их использования бойцами. Эта рукоятка — результат многочисленных испытаний, в ходе которых подбирались оптимальные форма, покрытие и баланс. Говорят, даже после нескольких часов перестрелки рука практически не устает.",
+          "en": "At Typhoon, they believe that technology is only as good as its ease of use in the field. This grip is the result of extensive testing to achieve the ideal shape, finish, and balance. Rumor has it that even after hours of combat, hand fatigue is barely noticeable.",
+          "es": "En Tifón acostumbran a confiar no solo en la tecnología, sino también en la comodidad con la que sus combatientes pueden utilizarla. Esta empuñadura es el resultado de numerosas pruebas destinadas a encontrar la forma, el revestimiento y el equilibrio óptimos. Dicen que, incluso tras varias horas de tiroteo, la mano apenas se cansa.",
+          "fr": "Au sein du « Typhon », on a toujours considéré que la technologie ne faisait pas tout : son ergonomie et sa facilité d\u0027utilisation par les combattants sont tout aussi importantes. Cette poignée est le fruit de nombreux essais visant à trouver la forme, le revêtement et l\u0027équilibre optimaux. On raconte que même après plusieurs heures d\u0027échanges de tirs, la main ne ressent pratiquement aucune fatigue.",
+          "ko": "\u0027타이푼\u0027에서는 기술력뿐만 아니라 전투원들이 장비를 얼마나 편리하게 사용할 수 있는지도 중요하게 여긴다. 이 손잡이는 최적의 형태와 표면 처리, 균형을 찾기 위해 수많은 시험을 거쳐 탄생했다. 몇 시간 동안 총격전을 벌인 뒤에도 손이 거의 피로해지지 않는다고 한다."
+        }
+      }
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "translation",
+        "key": "weapon.lore.attachment.all_suitable_targets",
+        "args": {},
+        "lines": {
+          "ru": "Подходит для",
+          "en": "Suitable for",
+          "es": "Adecuado para",
+          "fr": "Compatible avec",
+          "ko": "부착 가능"
+        }
+      },
+      "elements": [
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.gauss.name",
+            "args": {},
+            "lines": {
+              "ru": "Винтовка Гаусса",
+              "en": "Gauss Rifle",
+              "es": "Fusil Gauss",
+              "fr": "Fusil Gauss",
+              "ko": "가우스 소총"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.gauss_pistol.name",
+            "args": {},
+            "lines": {
+              "ru": "CR-72",
+              "en": "CR-72",
+              "es": "CR-72",
+              "fr": "CR-72",
+              "ko": "CR-72"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.cr380.name",
+            "args": {},
+            "lines": {
+              "ru": "CR-380",
+              "en": "CR-380",
+              "es": "CR-380",
+              "fr": "CR-380",
+              "ko": "CR-380"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ppk20.name",
+            "args": {},
+            "lines": {
+              "ru": "ППК-20",
+              "en": "PPK-20",
+              "es": "PPK-20",
+              "fr": "PPK-20",
+              "ko": "PPK-20"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.kriss.name",
+            "args": {},
+            "lines": {
+              "ru": "TDI KRISS Vector",
+              "en": "TDI KRISS Vector",
+              "es": "TDI KRISS Vector",
+              "fr": "TDI KRISS Vector",
+              "ko": "TDI KRISS 벡터"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.a545.name",
+            "args": {},
+            "lines": {
+              "ru": "А-545",
+              "en": "A-545",
+              "es": "A-545",
+              "fr": "A-545",
+              "ko": "A-545"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.f2000.name",
+            "args": {},
+            "lines": {
+              "ru": "FN F2000 Tactical",
+              "en": "FN F2000 Tactical",
+              "es": "FN F2000 táctico",
+              "fr": "FN F2000 Tactique",
+              "ko": "전술형 FN F2000"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ash12.name",
+            "args": {},
+            "lines": {
+              "ru": "АШ-12",
+              "en": "ASh-12",
+              "es": "ASh-12",
+              "fr": "ASh-12",
+              "ko": "ASh-12"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.sr3m.name",
+            "args": {},
+            "lines": {
+              "ru": "СР-3М",
+              "en": "SR-3M",
+              "es": "SR-3M",
+              "fr": "SR-3M",
+              "ko": "SR-3M"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.am17.name",
+            "args": {},
+            "lines": {
+              "ru": "АМ-17",
+              "en": "AM-17",
+              "es": "AM-17",
+              "fr": "AM-17",
+              "ko": "AM-17"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.scorpion.name",
+            "args": {},
+            "lines": {
+              "ru": "Scorpion EVO III",
+              "en": "Scorpion EVO III",
+              "es": "Scorpion EVO III",
+              "fr": "Scorpion EVO III",
+              "ko": "스콜피온 EVO III"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mpx.name",
+            "args": {},
+            "lines": {
+              "ru": "SIG MPX",
+              "en": "SIG MPX",
+              "es": "SIG MPX",
+              "fr": "SIG MPX",
+              "ko": "SIG MPX"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.amb17.name",
+            "args": {},
+            "lines": {
+              "ru": "АМБ-17",
+              "en": "AMB-17",
+              "es": "AMB-17",
+              "fr": "AMB-17",
+              "ko": "AMB-17"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak15.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-15",
+              "en": "AK-15",
+              "es": "AK-15",
+              "fr": "AK-15",
+              "ko": "AK-15"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.qbz191.name",
+            "args": {},
+            "lines": {
+              "ru": "QBZ-191 «Буревестник»",
+              "en": "QBZ-191 Thunderbird",
+              "es": "QBZ-191 Petrel",
+              "fr": "QBZ-191 L\u0027Oiseau-Tonnerre",
+              "ko": "QBZ-191 부레베스트니크"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ots14m.name",
+            "args": {},
+            "lines": {
+              "ru": "ОЦ-14М «Разряд»",
+              "en": "OTs-14M Surge",
+              "es": "OTs-14M Sobrecarga",
+              "fr": "OTs-14M Décharge",
+              "ko": "OTs-14M 서지"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.a762.name",
+            "args": {},
+            "lines": {
+              "ru": "А-762 «Арес»",
+              "en": "A-762 Ares",
+              "es": "A-762 Ares",
+              "fr": "A-762 Arès",
+              "ko": "A-762 아레스"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.pulse.name",
+            "args": {},
+            "lines": {
+              "ru": "PSA 20 STR «Пульс»",
+              "en": "PSA 20 STR Pulse",
+              "es": "PSA 20 STR Pulso",
+              "fr": "PSA 20 STR Pulse",
+              "ko": "PSA 20 STR 펄스"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.valm.name",
+            "args": {},
+            "lines": {
+              "ru": "АСМ «Сервал»",
+              "en": "ASM Serval",
+              "es": "ASM Serval",
+              "fr": "ASM Serval",
+              "ko": "ASM 세르발"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mk47.name",
+            "args": {},
+            "lines": {
+              "ru": "MK47 Mutant",
+              "en": "MK47 Mutant",
+              "es": "MK47 Mutante",
+              "fr": "MK47 Mutant",
+              "ko": "MK47 뮤턴트"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ks1.name",
+            "args": {},
+            "lines": {
+              "ru": "KS-1",
+              "en": "KS-1",
+              "es": "KS-1",
+              "fr": "KS-1",
+              "ko": "KS-1"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.arx160.name",
+            "args": {},
+            "lines": {
+              "ru": "Beretta ARX-160",
+              "en": "Beretta ARX160",
+              "es": "Beretta ARX-160",
+              "fr": "Beretta ARX160",
+              "ko": "베레타 ARX160"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mp7.name",
+            "args": {},
+            "lines": {
+              "ru": "HK MP7A2",
+              "en": "HK MP7A2",
+              "es": "HK MP7A2",
+              "fr": "HK MP7A2",
+              "ko": "HK MP7A2"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.honeybadger.name",
+            "args": {},
+            "lines": {
+              "ru": "AAC Honey Badger",
+              "en": "AAC Honey Badger",
+              "es": "Honey Badger",
+              "fr": "AAC Honey Badger",
+              "ko": "AAC Honey Badger"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.k2c1.name",
+            "args": {},
+            "lines": {
+              "ru": "K2C1",
+              "en": "K2C1",
+              "es": "K2C1",
+              "fr": "K2C1",
+              "ko": "K2C1"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ar57.name",
+            "args": {},
+            "lines": {
+              "ru": "«Холодный расчет»",
+              "en": "Cold Calculus",
+              "es": "Cálculo frío",
+              "fr": "« Froid calcul »",
+              "ko": "냉혹한 판단"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.lr300.name",
+            "args": {},
+            "lines": {
+              "ru": "LR-300",
+              "en": "LR-300",
+              "es": "LR-300",
+              "fr": "LR-300",
+              "ko": "LR-300"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.fal.name",
+            "args": {},
+            "lines": {
+              "ru": "FN FAL",
+              "en": "FN FAL",
+              "es": "FN FAL",
+              "fr": "FN FAL",
+              "ko": "FN FAL"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.scarh.name",
+            "args": {},
+            "lines": {
+              "ru": "FN SCAR-H",
+              "en": "FN SCAR-H",
+              "es": "FN SCAR-H",
+              "fr": "FN SCAR-H",
+              "ko": "FN SCAR-H"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.scarssr.name",
+            "args": {},
+            "lines": {
+              "ru": "FN SCAR SSR",
+              "en": "FN SCAR SSR",
+              "es": "FN SCAR SSR",
+              "fr": "FN SCAR SSR",
+              "ko": "FN SCAR SSR"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.famas.name",
+            "args": {},
+            "lines": {
+              "ru": "FAMAS G2",
+              "en": "FAMAS G2",
+              "es": "FAMAS G2",
+              "fr": "FAMAS G2",
+              "ko": "FAMAS G2"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.famas_sopmod.name",
+            "args": {},
+            "lines": {
+              "ru": "FAMAS G2 SG",
+              "en": "FAMAS G2 SG",
+              "es": "FAMAS G2 SG",
+              "fr": "FAMAS G2 SG",
+              "ko": "FAMAS G2 SG"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.xm8s.name",
+            "args": {},
+            "lines": {
+              "ru": "HK XM8S",
+              "en": "HK XM8S",
+              "es": "HK XM8S",
+              "fr": "HK XM8S",
+              "ko": "HK XM8S"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.hk417.name",
+            "args": {},
+            "lines": {
+              "ru": "HK417",
+              "en": "HK417",
+              "es": "HK417",
+              "fr": "HK417",
+              "ko": "HK417"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.dsa58.name",
+            "args": {},
+            "lines": {
+              "ru": "DSA-58",
+              "en": "DSA-58",
+              "es": "DSA-58",
+              "fr": "DSA-58",
+              "ko": "DSA-58"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak308.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-308",
+              "en": "AK-308",
+              "es": "AK-308",
+              "fr": "AK-308",
+              "ko": "AK-308"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.x95.name",
+            "args": {},
+            "lines": {
+              "ru": "IWI Tavor X95",
+              "en": "IWI Tavor X95",
+              "es": "IWI Tavor X95",
+              "fr": "IWI Tavor X95",
+              "ko": "IWI 타보르 X95"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.sa58.name",
+            "args": {},
+            "lines": {
+              "ru": "SA-58 CTC",
+              "en": "SA-58 CTC",
+              "es": "SA-58 CTC",
+              "fr": "SA-58 CTC",
+              "ko": "SA-58 CTC"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mk12.name",
+            "args": {},
+            "lines": {
+              "ru": "Derya MK-12 AS-103S",
+              "en": "Derya MK-12 AS-103S",
+              "es": "Derya MK-12 AS-103S",
+              "fr": "Derya MK-12 AS-103S",
+              "ko": "데리아 MK-12 AS-103S"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ks12.name",
+            "args": {},
+            "lines": {
+              "ru": "KS-12 Komrad",
+              "en": "KS-12 Komrad",
+              "es": "KS-12 Komrad",
+              "fr": "KS-12 Komrad",
+              "ko": "KS-12 콤라드"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.jackhammer.name",
+            "args": {},
+            "lines": {
+              "ru": "Pancor Jackhammer",
+              "en": "Pancor Jackhammer",
+              "es": "Pancor Jackhammer",
+              "fr": "Pancor Jackhammer",
+              "ko": "판코르 잭해머"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.spas15.name",
+            "args": {},
+            "lines": {
+              "ru": "Franchi SPAS-15",
+              "en": "Franchi SPAS-15",
+              "es": "Franchi SPAS-15",
+              "fr": "Franchi SPAS-15",
+              "ko": "프란치 SPAS-15"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.aek965.name",
+            "args": {},
+            "lines": {
+              "ru": "АЕК-965",
+              "en": "AEK-965",
+              "es": "AEK-965",
+              "fr": "AEK-965",
+              "ko": "AEK-965"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mr155_ultima.name",
+            "args": {},
+            "lines": {
+              "ru": "MP-155 Ultima",
+              "en": "MP-155 Ultima",
+              "es": "MP-155 Ultima",
+              "fr": "MP-155 Ultima",
+              "ko": "MP-155 Ultima"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.saiga12.name",
+            "args": {},
+            "lines": {
+              "ru": "Сайга-12",
+              "en": "Saiga-12",
+              "es": "Saiga-12",
+              "fr": "Saiga-12",
+              "ko": "사이가-12"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.rpl20.name",
+            "args": {},
+            "lines": {
+              "ru": "РПЛ-20",
+              "en": "RPL-20",
+              "es": "RPL-20",
+              "fr": "RPL-20",
+              "ko": "RPL-20"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.rpd_dsa.name",
+            "args": {},
+            "lines": {
+              "ru": "DSA RPD",
+              "en": "DSA RPD",
+              "es": "DSA RPD",
+              "fr": "DSA RPD",
+              "ko": "DSA RPD"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.m60.name",
+            "args": {},
+            "lines": {
+              "ru": "M60E4",
+              "en": "M60E4",
+              "es": "M60E4",
+              "fr": "M60E4",
+              "ko": "M60E4"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.k15.name",
+            "args": {},
+            "lines": {
+              "ru": "K15",
+              "en": "K15",
+              "es": "K15",
+              "fr": "K15",
+              "ko": "K15"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.deagle_mod.name",
+            "args": {},
+            "lines": {
+              "ru": "«Большой Билл»",
+              "en": "Big Bill",
+              "es": "Big Bill",
+              "fr": "Grand Bill",
+              "ko": "빅 빌"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.fal_a.name",
+            "args": {},
+            "lines": {
+              "ru": "FAL (А)",
+              "en": "FAL (A)",
+              "es": "FAL (A)",
+              "fr": "FAL (A)",
+              "ko": "FAL (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.scarh_a.name",
+            "args": {},
+            "lines": {
+              "ru": "SCAR-H (А)",
+              "en": "SCAR-H (A)",
+              "es": "SCAR-H (A)",
+              "fr": "SCAR-H (A)",
+              "ko": "SCAR-H (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.hk417_a.name",
+            "args": {},
+            "lines": {
+              "ru": "HK417 (А)",
+              "en": "HK417 (A)",
+              "es": "HK417 (A)",
+              "fr": "HK417 (A)",
+              "ko": "HK417 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.dsa58_a.name",
+            "args": {},
+            "lines": {
+              "ru": "DSA-58 (А)",
+              "en": "DSA-58 (A)",
+              "es": "DSA-58 (A)",
+              "fr": "DSA-58 (A)",
+              "ko": "DSA-58 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak308_a.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-308 (А)",
+              "en": "AK-308 (A)",
+              "es": "AK-308 (A)",
+              "fr": "AK-308 (A)",
+              "ko": "AK-308 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.x95_a.name",
+            "args": {},
+            "lines": {
+              "ru": "X95 (А)",
+              "en": "X95 (A)",
+              "es": "X95 (A)",
+              "fr": "X95 (A)",
+              "ko": "X95 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.svch_a.name",
+            "args": {},
+            "lines": {
+              "ru": "СВЧ (А)",
+              "en": "SVCh (A)",
+              "es": "SVCh (A)",
+              "fr": "SVCh (A)",
+              "ko": "SVCh (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.aug3_a.name",
+            "args": {},
+            "lines": {
+              "ru": "AUG A3 (А)",
+              "en": "AUG A3 (A)",
+              "es": "AUG A3 (A)",
+              "fr": "AUG A3 (A)",
+              "ko": "AUG A3 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mk12_a.name",
+            "args": {},
+            "lines": {
+              "ru": "Derya MK-12 (А)",
+              "en": "Derya MK-12 (A)",
+              "es": "Derya MK-12 (A)",
+              "fr": "Derya MK-12 (A)",
+              "ko": "데리아 MK-12 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak12_a.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-12 (А)",
+              "en": "AK-12 (A)",
+              "es": "AK-12 (A)",
+              "fr": "AK-12 (A)",
+              "ko": "AK-12 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.hk416_a.name",
+            "args": {},
+            "lines": {
+              "ru": "HK416 (А)",
+              "en": "HK416 (A)",
+              "es": "HK416 (A)",
+              "fr": "HK416 (A)",
+              "ko": "HK416 (A)"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.deagle.name",
+            "args": {},
+            "lines": {
+              "ru": "Desert Eagle Mark XIX",
+              "en": "Desert Eagle Mark XIX",
+              "es": "Desert Eagle Mark XIX",
+              "fr": "Desert Eagle Mark XIX",
+              "ko": "데저트 이글 마크 XIX"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.rsh12.name",
+            "args": {},
+            "lines": {
+              "ru": "РШ-12",
+              "en": "RSh-12",
+              "es": "RSh-12",
+              "fr": "RSh-12",
+              "ko": "RSh-12"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.vssm.name",
+            "args": {},
+            "lines": {
+              "ru": "ВСС-М «Винторез»",
+              "en": "VSS-M Vintorez",
+              "es": "VSS-M Vintorez",
+              "fr": "VSS-M Vintorez",
+              "ko": "VSS-M 빈토레즈"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mk14ebr.name",
+            "args": {},
+            "lines": {
+              "ru": "Mk 14 EBR",
+              "en": "Mk 14 EBR",
+              "es": "Mk 14 EBR",
+              "fr": "Mk 14 EBR",
+              "ko": "Mk 14 EBR"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.svch.name",
+            "args": {},
+            "lines": {
+              "ru": "СВЧ",
+              "en": "SVCh",
+              "es": "SVCh",
+              "fr": "SVCh",
+              "ko": "SVCh"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.qbu191.name",
+            "args": {},
+            "lines": {
+              "ru": "QBU-191",
+              "en": "QBU-191",
+              "es": "QBU-191",
+              "fr": "QBU‑191",
+              "ko": "QBU-191"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.vozduhan.name",
+            "args": {},
+            "lines": {
+              "ru": "«Воздухан»",
+              "en": "Capper",
+              "es": "Vendehumo",
+              "fr": "« Tchatcheur »",
+              "ko": "허언증"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.barrel_longdeagle.name",
+            "args": {},
+            "lines": {
+              "ru": "Удлиненный ствол D-Eagle XIX",
+              "en": "Extended Barrel D-Eagle XIX",
+              "es": "Extensión de cañón D-Eagle XIX",
+              "fr": "Extension de canon D-Eagle XIX",
+              "ko": "확장 총열 D-Eagle XIX"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ump45.name",
+            "args": {},
+            "lines": {
+              "ru": "HK UMP45",
+              "en": "HK UMP45",
+              "es": "HK UMP45",
+              "fr": "HK UMP45",
+              "ko": "HK UMP45"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mx4.name",
+            "args": {},
+            "lines": {
+              "ru": "Beretta Mx4 Storm",
+              "en": "Beretta Mx4 Storm",
+              "es": "Beretta Mx4 Storm",
+              "fr": "Beretta Mx4 Storm",
+              "ko": "베레타 Mx4 스톰"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.tact.name",
+            "args": {},
+            "lines": {
+              "ru": "PSA PA 10 «Такт»",
+              "en": "PSA PA 10 Beat",
+              "es": "PSA PA 10 Compás",
+              "fr": "PSA PA 10 Battement",
+              "ko": "PSA PA 10 비트"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.gornostay.name",
+            "args": {},
+            "lines": {
+              "ru": "АКС-9 «Горностай»",
+              "en": "AKS-9 Stoat",
+              "es": "AKS-9 Armiño",
+              "fr": "AKS-9 Hermine",
+              "ko": "AKS-9 호젓"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.k2.name",
+            "args": {},
+            "lines": {
+              "ru": "K2",
+              "en": "K2",
+              "es": "K2",
+              "fr": "K2",
+              "ko": "K2"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak203.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-203",
+              "en": "AK-203",
+              "es": "AK-203",
+              "fr": "AK-203",
+              "ko": "AK-203"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.lwrc.name",
+            "args": {},
+            "lines": {
+              "ru": "LWRC M6",
+              "en": "LWRC M6",
+              "es": "LWRC M6",
+              "fr": "LWRC M6",
+              "ko": "LWRC M6"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.aek973.name",
+            "args": {},
+            "lines": {
+              "ru": "АЕК-973 «Марс»",
+              "en": "AEK-973 Mars",
+              "es": "AEK-973 Marte",
+              "fr": "AEK-973 Mars",
+              "ko": "AEK-973 마르스"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.rhythm.name",
+            "args": {},
+            "lines": {
+              "ru": "PSA PA 10 «Ритм»",
+              "en": "PSA PA 10 Rhythm",
+              "es": "PSA PA 10 Ritmo",
+              "fr": "PSA PA 10 Rythme",
+              "ko": "PSA PA 10 리듬"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.akm9.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-9М «Койот»",
+              "en": "AK-9M Coyote",
+              "es": "AK-9M Coyote",
+              "fr": "AK-9M Coyote",
+              "ko": "AK-9M 코요테"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak103.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-103",
+              "en": "AK-103",
+              "es": "AK-103",
+              "fr": "AK-103",
+              "ko": "AK-103"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.g36c.name",
+            "args": {},
+            "lines": {
+              "ru": "HK G36C",
+              "en": "HK G36C",
+              "es": "HK G36C",
+              "fr": "HK G36C",
+              "ko": "HK G36C"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.aek971.name",
+            "args": {},
+            "lines": {
+              "ru": "АЕК-971",
+              "en": "AEK-971",
+              "es": "AEK-971",
+              "fr": "AEK-971",
+              "ko": "AEK-971"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.aug9xs.name",
+            "args": {},
+            "lines": {
+              "ru": "Steyr AUG A3 9mm XS",
+              "en": "Steyr AUG A3 9mm XS",
+              "es": "Steyr AUG A3 9mm XS",
+              "fr": "Steyr AUG A3 9mm XS",
+              "ko": "슈타이어 AUG A3 9mm XS"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.sig516.name",
+            "args": {},
+            "lines": {
+              "ru": "SIG 516",
+              "en": "SIG 516",
+              "es": "SIG 516",
+              "fr": "SIG 516",
+              "ko": "SIG 516"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.hk416.name",
+            "args": {},
+            "lines": {
+              "ru": "HK416",
+              "en": "HK416",
+              "es": "HK416",
+              "fr": "HK416",
+              "ko": "HK416"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.rpk16.name",
+            "args": {},
+            "lines": {
+              "ru": "РПК-16",
+              "en": "RPK-16",
+              "es": "RPK-16",
+              "fr": "RPK-16",
+              "ko": "RPK-16"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.aug3.name",
+            "args": {},
+            "lines": {
+              "ru": "Steyr AUG A3",
+              "en": "Steyr AUG A3",
+              "es": "Steyr AUG A3",
+              "fr": "Steyr AUG A3",
+              "ko": "슈타이어 AUG A3"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ak12.name",
+            "args": {},
+            "lines": {
+              "ru": "АК-12",
+              "en": "AK-12",
+              "es": "AK-12",
+              "fr": "AK-12",
+              "ko": "AK-12"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.oreh.name",
+            "args": {},
+            "lines": {
+              "ru": "ПП «Орех»",
+              "en": "SMG Nut",
+              "es": "SMG Nut",
+              "fr": "SMG Noix",
+              "ko": "SMG 너트"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.mc558.name",
+            "args": {},
+            "lines": {
+              "ru": "МЦ-558",
+              "en": "MTs-558",
+              "es": "MTs-558",
+              "fr": "MTs-558",
+              "ko": "MTs-558"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_m1pacs.name",
+            "args": {},
+            "lines": {
+              "ru": "Ложе Springfield M1A PACS",
+              "en": "Springfield M1A PACS Stock",
+              "es": "Culata Springfield M1A PACS",
+              "fr": "Crosse Springfield M1A PACS",
+              "ko": "스프링필드 M1A PACS 개머리판"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.barrel_longdeagle7.name",
+            "args": {},
+            "lines": {
+              "ru": "Удлиненный ствол D-Eagle VII",
+              "en": "Extended Barrel D-Eagle VII",
+              "es": "Extensión de cañón D-Eagle VII",
+              "fr": "Extension de canon D-Eagle VII",
+              "ko": "확장 총열 D-Eagle VII"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.ump.name",
+            "args": {},
+            "lines": {
+              "ru": "HK UMP9",
+              "en": "HK UMP9",
+              "es": "HK UMP9",
+              "fr": "HK UMP9",
+              "ko": "HK UMP9"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.scarl.name",
+            "args": {},
+            "lines": {
+              "ru": "FN SCAR-L",
+              "en": "FN SCAR-L",
+              "es": "FN SCAR-L",
+              "fr": "FN SCAR-L",
+              "ko": "FN SCAR-L"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_p90ris.name",
+            "args": {},
+            "lines": {
+              "ru": "Цевье RIS P90",
+              "en": "RIS P90 Handguard",
+              "es": "Guardamanos RIS P90",
+              "fr": "Garde-mainsRIS P90",
+              "ko": "RIS P90 총열덮개"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_ppsh.name",
+            "args": {},
+            "lines": {
+              "ru": "Набор планок для ППШ",
+              "en": "Pack of Rails for PPSh",
+              "es": "Pack de raíles para PPSh",
+              "fr": "Ensemble de rails pour PPSh",
+              "ko": "PPSh용 레일 팩"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_mp5ris.name",
+            "args": {},
+            "lines": {
+              "ru": "Цевье MP5 с планками Пикатинни",
+              "en": "MP5 Handguard with Picatinny Rail",
+              "es": "Guardamanos MP5 con raíl Picatinny",
+              "fr": "Garde-main MP5 avec rail",
+              "ko": "피카티니 레일이 달린 MP5 총열덮개"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_b21m.name",
+            "args": {},
+            "lines": {
+              "ru": "Цевье Б-21М",
+              "en": "B-21M Handguard",
+              "es": "Guardamanos B-21M",
+              "fr": "Garde-mainsB-21M",
+              "ko": "B-21M 총열덮개"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_uziris.name",
+            "args": {},
+            "lines": {
+              "ru": "Цевье с направляющей RIS для Uzi",
+              "en": "Handguard with Guiding RIS for Uzi",
+              "es": "Guardamanos con guía RIS para Uzi",
+              "fr": "Garde-main avec guide RIS (Uzi)",
+              "ko": "Uzi용 유도 RIS 총열덮개"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_sks.name",
+            "args": {},
+            "lines": {
+              "ru": "Тактическое ложе для СКС",
+              "en": "Tactical Stock for SKS",
+              "es": "Culata táctica para SKS",
+              "fr": "Crosse tactique SKS",
+              "ko": "SKS용 전술 개머리판"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.att.forend_kedrris.name",
+            "args": {},
+            "lines": {
+              "ru": "Планка RIS на ПП-91 «Кедр»",
+              "en": "RIS Rail for PP-91 Kedr",
+              "es": "Raíl RIS para PP-91 Kedr",
+              "fr": "Rail RIS pour PP-91 Kedr",
+              "ko": "PP-91 Kedr용 RIS 레일"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

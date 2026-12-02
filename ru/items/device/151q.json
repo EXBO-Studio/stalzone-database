@@ -1,0 +1,272 @@
+{
+  "id": "151q",
+  "category": "device",
+  "name": {
+    "type": "translation",
+    "key": "item.device.dshd_sak2.name",
+    "args": {},
+    "lines": {
+      "ru": "Детектор широкого диапазона САК-2",
+      "en": "SAC-2 Wide Range Detector",
+      "es": "Detector de gran alcance SAK-2",
+      "fr": "Détecteur Longue Portée SAK-2",
+      "ko": "SAC-2 광역 탐지기"
+    }
+  },
+  "color": "RANK_VETERAN",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.veteran",
+            "args": {},
+            "lines": {
+              "ru": "Ветеран",
+              "en": "Veteran",
+              "es": "Veterano",
+              "fr": "Vétéran",
+              "ko": "베테랑"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.device",
+            "args": {},
+            "lines": {
+              "ru": "Устройства",
+              "en": "Devices",
+              "es": "Dispositivos",
+              "fr": "Appareils",
+              "ko": "장치"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 1.25,
+          "formatted": {
+            "value": {
+              "ru": "1,25 кг",
+              "en": "1.25 kg",
+              "es": "1,25 kg",
+              "fr": "1,25 kg",
+              "ko": "1.25 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.durability",
+            "args": {},
+            "lines": {
+              "ru": "Прочность",
+              "en": "Durability",
+              "es": "Durabilidad",
+              "fr": "Durabilité",
+              "ko": "내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.energy",
+            "args": {},
+            "lines": {
+              "ru": "Заряд",
+              "en": "Charge",
+              "es": "Carga",
+              "fr": "Charge",
+              "ko": "충전"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.energy_value",
+            "args": {
+              "currentEnergy": "1200.0",
+              "maxEnergy": "1200.0",
+              "energy": "100.0"
+            },
+            "lines": {
+              "ru": "1200/1 200 mAh (100%)",
+              "en": "1200/1,200 mAh (100%)",
+              "es": "1200/1.200 mAh (100 %)",
+              "fr": "1200/1 200 mAh (100 %)",
+              "ko": "1200/1,200 mAh (100%)"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.scan_range",
+            "args": {},
+            "lines": {
+              "ru": "Радиус сканирования",
+              "en": "Scan range",
+              "es": "Alcance del escaneo",
+              "fr": "Portée du scan",
+              "ko": "스캔 범위"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.scan_range.format",
+            "args": {
+              "range": "250"
+            },
+            "lines": {
+              "ru": "250 м",
+              "en": "250m",
+              "es": "250m",
+              "fr": "250m",
+              "ko": "250m"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.info.scan_energy_consuming",
+            "args": {},
+            "lines": {
+              "ru": "Потреб. энергии",
+              "en": "Energy consumption",
+              "es": "Consumo de energía",
+              "fr": "Consommation d\u0027énergie",
+              "ko": "에너지 소모량"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "anomaly.tooltip.scanner.scan_energy_consuming.format",
+            "args": {
+              "energyConsuming": "100"
+            },
+            "lines": {
+              "ru": "100 mAh",
+              "en": "100 mAh",
+              "es": "100 mAh",
+              "fr": "100 m Ah",
+              "ko": "100 mAh"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.device.dshd_sak2.description",
+        "args": {},
+        "lines": {
+          "ru": "Устройство промышленного производства за авторством НИИ-7, созданное на основе уже вездесущей платы с образца №137-ВА.\\nС времени выпуска в 2018 году внешний вид САК-2 не менялся, что сказалось на его немного устаревшем дизайне, напоминающем старые сенсорные планшеты с широкими рамками.\\nНекоторых сталкеров путает номер в названии устройства, однако, как оправдываются создатели сканера, по-настоящему первым САКом был именно образец №137-ВА, так что было бы несправедливо отбирать первенство в изобретении у Зоны.",
+          "en": "An industrially manufactured device designed by Research Institute 7, based on the now-ubiquitous board from No. 137-VA.\\nThe SAC-2’s appearance has not changed since its release in 2018, which accounts for its somewhat dated design, reminiscent of old touchscreen tablets with thick bezels.\\nSome stalkers are confused by the number in the device’s name, but according to the scanner’s creators, the true first SAC was No. 137-VA—so it would be unfair to rob the Zone of credit for the invention.",
+          "es": "Dispositivo de fabricación industrial desarrollado por el Instituto de Investigación 7, creado a partir de la ya omnipresente placa del modelo n.° 137-IA.\\nDesde su lanzamiento en 2018, el aspecto del SAK-2 no ha cambiado, lo que se refleja en su diseño algo anticuado, parecido al de las antiguas tabletas táctiles con marcos anchos.\\nA algunos stalkers les confunde el número del nombre del dispositivo; sin embargo, según justifican los creadores del escáner, el verdadero primer SAK fue precisamente el modelo n.° 137-IA, así que no sería justo arrebatarle a la Zona el mérito de la invención.",
+          "fr": "Appareil produit par l\u0027Institut de recherche 7, conçu à partir de la désormais célèbre carte du prototype n°137-VA.\\nDepuis sa sortie en 2018, le SAK-2 n\u0027a pratiquement pas changé d\u0027apparence. Son design commence donc à dater et rappelle les anciennes tablettes tactiles aux larges bordures.\\nLe 2 de son nom intrigue parfois les stalkers. D\u0027après ses concepteurs, le véritable premier SAK était le prototype n°137-VA. Il aurait donc été injuste de retirer à la Zone la paternité de cette invention.",
+          "ko": "제7연구소에서 제작한 산업용 장치로, 이미 널리 사용되는 137-VA 샘플의 기판을 기반으로 만들어졌다.\\n2018년 출시 이후 SAK-2의 외형은 변하지 않았으며, 이로 인해 넓은 베젤을 가진 구형 터치 태블릿을 연상시키는 다소 낡은 디자인이 되었다.\\n일부 스토커들은 장치명에 포함된 번호 때문에 혼란스러워하지만, 스캐너 제작자들의 설명에 따르면 진정한 최초의 SAK은 바로 137-VA 샘플이었기에, 발명에 대한 최초의 권리를 구역에게서 빼앗는 것은 부당하다고 한다."
+        }
+      }
+    }
+  ]
+}

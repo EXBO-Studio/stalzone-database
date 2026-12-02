@@ -254,8 +254,8 @@
               "ko": "방사능"
             }
           },
-          "value": -32.4,
-          "limit": 46.511665,
+          "value": 0.0,
+          "limit": 197.2093,
           "withinLimit": true
         },
         {

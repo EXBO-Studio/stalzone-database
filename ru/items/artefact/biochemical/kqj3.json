@@ -369,6 +369,34 @@
             "nameColor": "53C353",
             "valueColor": "53C353"
           }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
+            "key": "stalker.artefact_properties.factor.recoil_bonus",
+            "args": {},
+            "lines": {
+              "ru": "Отдача",
+              "en": "Recoil",
+              "es": "Retroceso",
+              "fr": "Recul",
+              "ko": "반동"
+            }
+          },
+          "min": -2.2,
+          "max": -1.8700001,
+          "formatted": {
+            "value": {
+              "ru": "[-2,2%; -1,87%]",
+              "en": "[-2.2%; -1.87%]",
+              "es": "[-2,2 %; -1,87 %]",
+              "fr": "[-2,2%; -1,87%]",
+              "ko": "[-2.2%; -1.87%]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
         }
       ]
     },

@@ -381,6 +381,21 @@
           "type": "item",
           "name": {
             "type": "translation",
+            "key": "item.wpn.ar57.name",
+            "args": {},
+            "lines": {
+              "ru": "«Холодный расчет»",
+              "en": "Cold Calculus",
+              "es": "Cálculo frío",
+              "fr": "« Froid calcul »",
+              "ko": "냉혹한 판단"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
             "key": "item.wpn.oc33.name",
             "args": {},
             "lines": {
