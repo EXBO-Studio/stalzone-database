@@ -268,14 +268,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 49.44238,
+              "value": 46.90427,
               "formatted": {
                 "value": {
-                  "ru": "49,44 ед",
-                  "en": "49.44 unit(s)",
-                  "es": "49,44 unidad(es)",
-                  "fr": "49,44 unité(s)",
-                  "ko": "49.44 유닛"
+                  "ru": "46,9 ед",
+                  "en": "46.9 unit(s)",
+                  "es": "46,9 unidad(es)",
+                  "fr": "46,9 unité(s)",
+                  "ko": "46.9 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -666,14 +666,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 49.44238,
+              "value": 46.90427,
               "formatted": {
                 "value": {
-                  "ru": "49,44 ед",
-                  "en": "49.44 unit(s)",
-                  "es": "49,44 unidad(es)",
-                  "fr": "49,44 unité(s)",
-                  "ko": "49.44 유닛"
+                  "ru": "46,9 ед",
+                  "en": "46.9 unit(s)",
+                  "es": "46,9 unidad(es)",
+                  "fr": "46,9 unité(s)",
+                  "ko": "46.9 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -693,14 +693,14 @@
                   "ko": "최소 피해"
                 }
               },
-              "value": 29.442072,
+              "value": 27.919207,
               "formatted": {
                 "value": {
-                  "ru": "29,44 ед",
-                  "en": "29.44 unit(s)",
-                  "es": "29,44 unidad(es)",
-                  "fr": "29,44 unité(s)",
-                  "ko": "29.44 유닛"
+                  "ru": "27,92 ед",
+                  "en": "27.92 unit(s)",
+                  "es": "27,92 unidad(es)",
+                  "fr": "27,92 unité(s)",
+                  "ko": "27.92 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -2345,9 +2345,9 @@
     },
     {
       "type": "damage",
-      "startDamage": 49.44238,
+      "startDamage": 46.90427,
       "damageDecreaseStart": 14.0,
-      "endDamage": 29.442072,
+      "endDamage": 27.919207,
       "damageDecreaseEnd": 48.0,
       "maxDistance": 80.0
     },

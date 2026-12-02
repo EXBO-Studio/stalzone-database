@@ -1,0 +1,122 @@
+{
+  "id": "p6r42",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.amb17_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Сингулярность»",
+      "en": "Singularity",
+      "es": "Singularidad",
+      "fr": "Singularité",
+      "ko": "특이점"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.amb17_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Модификация, выполненная по заказу одного из оперативников «Зивкаса», изучавшего территорию «Колизея».\\n\\nКак сказал сам заказчик, хотя некоторые благие устремления приводят к ужасным последствиям, это не повод отказываться от них.",
+          "en": "A modification commissioned by a ZIVCAS operative who was studying the Coliseum area.\\n\\nAs the client himself put it, while some good intentions can lead to terrible consequences, that is no reason to abandon them.",
+          "es": "Una modificación realizada por encargo de uno de los operativos de ZIVCAS que exploraba el territorio del Coliseo.\\n\\nSegún el propio cliente, aunque algunas buenas intenciones conduzcan a consecuencias terribles, eso no significa que haya que renunciar a ellas.",
+          "fr": "Modification réalisée sur commande de l\u0027un des agents de terrain de ZIVCAS, qui étudiait le territoire du « Colisée ».\\n\\nComme l\u0027a dit le commanditaire lui-même, bien que certaines nobles aspirations entraînent d\u0027horribles conséquences, ce n\u0027est pas une raison pour y renoncer.",
+          "ko": "콜로세움 일대를 조사하던 지브카스 소속 작전요원의 의뢰로 제작된 개조 장비다.\\n\\n의뢰인의 말에 따르면, 아무리 선한 의도라도 끔찍한 결과를 낳을 수 있지만, 그렇다고 선한 뜻을 포기할 이유는 없다고 한다."
+        }
+      }
+    },
+    {},
+    {}
+  ]
+}

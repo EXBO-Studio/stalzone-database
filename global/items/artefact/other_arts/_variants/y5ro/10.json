@@ -341,6 +341,34 @@
             "nameColor": "C15252",
             "valueColor": "C15252"
           }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
+            "key": "stalker.artefact_properties.factor.fall_protection",
+            "args": {},
+            "lines": {
+              "ru": "Снижение урона от падения",
+              "en": "Fall damage reduction",
+              "es": "Reducción del daño por caída",
+              "fr": "Réduction des dégâts de chute",
+              "ko": "낙하 피해 감소"
+            }
+          },
+          "min": -25.0,
+          "max": -21.25,
+          "formatted": {
+            "value": {
+              "ru": "[-25%; -21,25%]",
+              "en": "[-25%; -21.25%]",
+              "es": "[-25 %; -21,25 %]",
+              "fr": "[-25%; -21,25%]",
+              "ko": "[-25%; -21.25%]"
+            },
+            "nameColor": "C15252",
+            "valueColor": "C15252"
+          }
         }
       ]
     },

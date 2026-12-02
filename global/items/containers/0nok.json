@@ -255,7 +255,7 @@
             }
           },
           "value": 0.0,
-          "limit": 25.000025,
+          "limit": 25.000027,
           "withinLimit": true
         },
         {
@@ -273,7 +273,7 @@
             }
           },
           "value": 0.0,
-          "limit": 25.000025,
+          "limit": 25.000027,
           "withinLimit": true
         },
         {
@@ -291,7 +291,7 @@
             }
           },
           "value": 0.0,
-          "limit": 25.000025,
+          "limit": 25.000027,
           "withinLimit": true
         },
         {
@@ -309,7 +309,7 @@
             }
           },
           "value": 0.0,
-          "limit": 25.000025,
+          "limit": 25.000027,
           "withinLimit": true
         },
         {
@@ -326,8 +326,8 @@
               "ko": "서리"
             }
           },
-          "value": 20.0,
-          "limit": 20.0,
+          "value": 0.0,
+          "limit": -0.0,
           "withinLimit": true
         }
       ]

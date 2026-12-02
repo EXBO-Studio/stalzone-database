@@ -123,14 +123,14 @@
           "type": "text",
           "text": {
             "type": "translation",
-            "key": "weapon.tooltip.bullet.low_penetration",
+            "key": "weapon.tooltip.bullet.high_penetration",
             "args": {},
             "lines": {
-              "ru": "Низкая пробиваемость",
-              "en": "Low penetration",
-              "es": "Penetración baja",
-              "fr": "Faible pénétration",
-              "ko": "낮은 관통력"
+              "ru": "Высокая пробиваемость",
+              "en": "High penetration",
+              "es": "Penetración alta",
+              "fr": "Forte pénétration",
+              "ko": "높은 관통력"
             }
           }
         }
@@ -193,14 +193,14 @@
               "ko": "출혈"
             }
           },
-          "value": 1.0,
+          "value": 2.5,
           "formatted": {
             "value": {
-              "ru": "+1%",
-              "en": "+1%",
-              "es": "+1 %",
-              "fr": "+1%",
-              "ko": "+1%"
+              "ru": "+2,5%",
+              "en": "+2.5%",
+              "es": "+2,5 %",
+              "fr": "+2,5%",
+              "ko": "+2.5%"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"

@@ -295,14 +295,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 53.823174,
+              "value": 54.05976,
               "formatted": {
                 "value": {
-                  "ru": "53,82 ед",
-                  "en": "53.82 unit(s)",
-                  "es": "53,82 unidad(es)",
-                  "fr": "53,82 unité(s)",
-                  "ko": "53.82 유닛"
+                  "ru": "54,06 ед",
+                  "en": "54.06 unit(s)",
+                  "es": "54,06 unidad(es)",
+                  "fr": "54,06 unité(s)",
+                  "ko": "54.06 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -693,14 +693,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 53.823174,
+              "value": 54.05976,
               "formatted": {
                 "value": {
-                  "ru": "53,82 ед",
-                  "en": "53.82 unit(s)",
-                  "es": "53,82 unidad(es)",
-                  "fr": "53,82 unité(s)",
-                  "ko": "53.82 유닛"
+                  "ru": "54,06 ед",
+                  "en": "54.06 unit(s)",
+                  "es": "54,06 unidad(es)",
+                  "fr": "54,06 unité(s)",
+                  "ko": "54.06 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -2220,7 +2220,7 @@
     },
     {
       "type": "damage",
-      "startDamage": 53.823174,
+      "startDamage": 54.05976,
       "damageDecreaseStart": 25.0,
       "endDamage": 41.757317,
       "damageDecreaseEnd": 80.0,

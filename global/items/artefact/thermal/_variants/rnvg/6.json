@@ -262,34 +262,6 @@
           "type": "range",
           "name": {
             "type": "translation",
-            "key": "stalker.artefact_properties.factor.stamina_bonus",
-            "args": {},
-            "lines": {
-              "ru": "Выносливость",
-              "en": "Stamina",
-              "es": "Aguante",
-              "fr": "Endurance",
-              "ko": "스태미나"
-            }
-          },
-          "min": 14.470401,
-          "max": 17.024,
-          "formatted": {
-            "value": {
-              "ru": "[+14,47%; +17,02%]",
-              "en": "[+14.47%; +17.02%]",
-              "es": "[+14,47 %; +17,02 %]",
-              "fr": "[+14,47%; +17,02%]",
-              "ko": "[+14.47%; +17.02%]"
-            },
-            "nameColor": "53C353",
-            "valueColor": "53C353"
-          }
-        },
-        {
-          "type": "range",
-          "name": {
-            "type": "translation",
             "key": "stalker.artefact_properties.factor.sprint_speed_modifier",
             "args": {},
             "lines": {
@@ -318,6 +290,34 @@
           "type": "range",
           "name": {
             "type": "translation",
+            "key": "stalker.artefact_properties.factor.stamina_regeneration_bonus",
+            "args": {},
+            "lines": {
+              "ru": "Восстановление выносливости",
+              "en": "Stamina recovery",
+              "es": "Recuperación de aguante",
+              "fr": "Récupération d\u0027endurance",
+              "ko": "스태미나 재생"
+            }
+          },
+          "min": 2.2848003,
+          "max": 2.6880002,
+          "formatted": {
+            "value": {
+              "ru": "[+2,28%; +2,69%]",
+              "en": "[+2.28%; +2.69%]",
+              "es": "[+2,28 %; +2,69 %]",
+              "fr": "[+2,28%; +2,69%]",
+              "ko": "[+2.28%; +2.69%]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
             "key": "stalker.artefact_properties.factor.heal_efficiency",
             "args": {},
             "lines": {
@@ -328,15 +328,15 @@
               "ko": "치유 효율"
             }
           },
-          "min": 4.8552,
-          "max": 5.712,
+          "min": 6.9496007,
+          "max": 8.176001,
           "formatted": {
             "value": {
-              "ru": "[+4,86%; +5,71%]",
-              "en": "[+4.86%; +5.71%]",
-              "es": "[+4,86 %; +5,71 %]",
-              "fr": "[+4,86%; +5,71%]",
-              "ko": "[+4.86%; +5.71%]"
+              "ru": "[+6,95%; +8,18%]",
+              "en": "[+6.95%; +8.18%]",
+              "es": "[+6,95 %; +8,18 %]",
+              "fr": "[+6,95%; +8,18%]",
+              "ko": "[+6.95%; +8.18%]"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"
@@ -393,6 +393,34 @@
               "es": "[-4,48; -3,81]",
               "fr": "[-4,48; -3,81]",
               "ko": "[-4.48; -3.81]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
+            "key": "stalker.artefact_properties.factor.reaction_to_burn",
+            "args": {},
+            "lines": {
+              "ru": "Реакция на ожог",
+              "en": "Reaction to burns",
+              "es": "Reacción a las quemaduras",
+              "fr": "Réaction aux brûlures",
+              "ko": "발화 대항"
+            }
+          },
+          "min": 0.7616,
+          "max": 0.896,
+          "formatted": {
+            "value": {
+              "ru": "[+0,76%; +0,9%]",
+              "en": "[+0.76%; +0.9%]",
+              "es": "[+0,76 %; +0,9 %]",
+              "fr": "[+0,76%; +0,9%]",
+              "ko": "[+0.76%; +0.9%]"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"

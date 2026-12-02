@@ -268,14 +268,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 48.7,
+              "value": 46.2,
               "formatted": {
                 "value": {
-                  "ru": "48,7 ед",
-                  "en": "48.7 unit(s)",
-                  "es": "48,7 unidad(es)",
-                  "fr": "48,7 unité(s)",
-                  "ko": "48.7 유닛"
+                  "ru": "46,2 ед",
+                  "en": "46.2 unit(s)",
+                  "es": "46,2 unidad(es)",
+                  "fr": "46,2 unité(s)",
+                  "ko": "46.2 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -666,14 +666,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 48.7,
+              "value": 46.2,
               "formatted": {
                 "value": {
-                  "ru": "48,7 ед",
-                  "en": "48.7 unit(s)",
-                  "es": "48,7 unidad(es)",
-                  "fr": "48,7 unité(s)",
-                  "ko": "48.7 유닛"
+                  "ru": "46,2 ед",
+                  "en": "46.2 unit(s)",
+                  "es": "46,2 unidad(es)",
+                  "fr": "46,2 unité(s)",
+                  "ko": "46.2 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -693,14 +693,14 @@
                   "ko": "최소 피해"
                 }
               },
-              "value": 29.0,
+              "value": 27.5,
               "formatted": {
                 "value": {
-                  "ru": "29 ед",
-                  "en": "29 unit(s)",
-                  "es": "29 unidad(es)",
-                  "fr": "29 unité(s)",
-                  "ko": "29 유닛"
+                  "ru": "27,5 ед",
+                  "en": "27.5 unit(s)",
+                  "es": "27,5 unidad(es)",
+                  "fr": "27,5 unité(s)",
+                  "ko": "27.5 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -2274,9 +2274,9 @@
     },
     {
       "type": "damage",
-      "startDamage": 48.7,
+      "startDamage": 46.2,
       "damageDecreaseStart": 14.0,
-      "endDamage": 29.0,
+      "endDamage": 27.5,
       "damageDecreaseEnd": 48.0,
       "maxDistance": 80.0
     },

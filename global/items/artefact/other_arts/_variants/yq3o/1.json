@@ -290,6 +290,34 @@
           "type": "range",
           "name": {
             "type": "translation",
+            "key": "stalker.artefact_properties.factor.stamina_regeneration_bonus",
+            "args": {},
+            "lines": {
+              "ru": "Восстановление выносливости",
+              "en": "Stamina recovery",
+              "es": "Recuperación de aguante",
+              "fr": "Récupération d\u0027endurance",
+              "ko": "스태미나 재생"
+            }
+          },
+          "min": 1.4739,
+          "max": 1.734,
+          "formatted": {
+            "value": {
+              "ru": "[+1,47%; +1,73%]",
+              "en": "[+1.47%; +1.73%]",
+              "es": "[+1,47 %; +1,73 %]",
+              "fr": "[+1,47%; +1,73%]",
+              "ko": "[+1.47%; +1.73%]"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "range",
+          "name": {
+            "type": "translation",
             "key": "stalker.artefact_properties.factor.heal_efficiency",
             "args": {},
             "lines": {

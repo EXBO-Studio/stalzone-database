@@ -1,0 +1,121 @@
+{
+  "id": "g4976",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.style.melee.katana_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Морозная сталь»",
+      "en": "Frost Steel",
+      "es": "Acero gélido",
+      "fr": "« Acier de Givre »",
+      "ko": "서리 강철"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.melee_style",
+            "args": {},
+            "lines": {
+              "ru": "Облик ножа",
+              "en": "Knife Style",
+              "es": "Estilo de cuchillo",
+              "fr": "Style d\u0027armes de mêlée",
+              "ko": "칼 외형"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.style.melee.katana_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Неизвестно, кому первому пришла в голову идея украсить катану обрывками белой ткани. Одни говорят, что это была попытка замаскировать оружие, другие — что таким образом владелец отмечал каждую удачную вылазку. Как бы то ни было, теперь подобная отделка встречается у любителей холодного оружия по всей Зоне.",
+          "en": "No one knows who first came up with the idea of decorating a katana with scraps of white fabric. Some say it was an attempt to camouflage the weapon; others claim the owner used them to commemorate every successful raid. Either way, this kind of decoration can now be seen among melee weapon enthusiasts across the Zone.",
+          "es": "Nadie sabe a quién se le ocurrió primero la idea de decorar una katana con jirones de tela blanca. Algunos dicen que fue un intento de camuflar el arma; otros, que su propietario marcaba así cada incursión exitosa. Sea como fuere, este tipo de decoración se ha extendido entre los aficionados a las armas blancas de toda la Zona.",
+          "fr": "On ignore à qui est venue en premier l\u0027idée de décorer un katana avec des morceaux de tissu blanc. Certains disent qu\u0027il s\u0027agissait d\u0027une tentative de dissimuler l\u0027arme, d\u0027autres que le propriétaire marquait ainsi chaque expédition réussie. Quoi qu\u0027il en soit, ce type de décoration se retrouve désormais chez les amateurs d\u0027armes blanches de toute la Zone.",
+          "ko": "누가 처음으로 흰 천 조각을 카타나에 장식할 생각을 했는지는 아무도 모른다. 무기를 위장하려는 목적이었다는 사람도 있고, 주인이 무사히 탐사를 마칠 때마다 하나씩 묶어둔 것이라는 사람도 있다. 이유야 어찌 됐든, 이제 이런 장식은 구역 곳곳의 냉병기 애호가들 사이에서 흔히 볼 수 있게 되었다."
+        }
+      }
+    },
+    {}
+  ]
+}

@@ -226,14 +226,41 @@
               "ko": "이동 속도"
             }
           },
-          "value": 10.0,
+          "value": 7.5,
           "formatted": {
             "value": {
-              "ru": "+10%",
-              "en": "+10%",
-              "es": "+10 %",
-              "fr": "+10%",
-              "ko": "+10%"
+              "ru": "+7,5%",
+              "en": "+7.5%",
+              "es": "+7,5 %",
+              "fr": "+7,5%",
+              "ko": "+7.5%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.artefact_properties.factor.sprint_speed_modifier",
+            "args": {},
+            "lines": {
+              "ru": "Скорость бега",
+              "en": "Running speed",
+              "es": "Velocidad de carrera",
+              "fr": "Vitesse de course",
+              "ko": "달리기 속도"
+            }
+          },
+          "value": 2.5,
+          "formatted": {
+            "value": {
+              "ru": "+2,5%",
+              "en": "+2.5%",
+              "es": "+2,5 %",
+              "fr": "+2,5%",
+              "ko": "+2.5%"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"

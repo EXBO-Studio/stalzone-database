@@ -123,14 +123,14 @@
           "type": "text",
           "text": {
             "type": "translation",
-            "key": "weapon.tooltip.bullet.low_penetration",
+            "key": "weapon.tooltip.bullet.high_penetration",
             "args": {},
             "lines": {
-              "ru": "Низкая пробиваемость",
-              "en": "Low penetration",
-              "es": "Penetración baja",
-              "fr": "Faible pénétration",
-              "ko": "낮은 관통력"
+              "ru": "Высокая пробиваемость",
+              "en": "High penetration",
+              "es": "Penetración alta",
+              "fr": "Forte pénétration",
+              "ko": "높은 관통력"
             }
           }
         }
@@ -179,6 +179,33 @@
         "text": ""
       },
       "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.tooltip.bullet.stat_name.damage",
+            "args": {},
+            "lines": {
+              "ru": "Урон",
+              "en": "Damage",
+              "es": "Daño",
+              "fr": "Dégâts",
+              "ko": "피해"
+            }
+          },
+          "value": 4.249978,
+          "formatted": {
+            "value": {
+              "ru": "+4,25%",
+              "en": "+4.25%",
+              "es": "+4,25 %",
+              "fr": "+4,25%",
+              "ko": "+4.25%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
         {
           "type": "numeric",
           "name": {
@@ -274,14 +301,14 @@
               "ko": "저지력"
             }
           },
-          "value": 50.0,
+          "value": 45.0,
           "formatted": {
             "value": {
-              "ru": "+50",
-              "en": "+50",
-              "es": "+50",
-              "fr": "+50",
-              "ko": "+50"
+              "ru": "+45",
+              "en": "+45",
+              "es": "+45",
+              "fr": "+45",
+              "ko": "+45"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"

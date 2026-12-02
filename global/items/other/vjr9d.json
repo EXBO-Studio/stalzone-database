@@ -1,0 +1,121 @@
+{
+  "id": "vjr9d",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.ak15_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Народное»",
+      "en": "Folk",
+      "es": "Folclore",
+      "fr": "Folklore",
+      "ko": "정든"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.ak15_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Кастомизация АК-15 под народные мотивы и ничего более. По словам автора, на преломляющийся паттерн покраски его натолкнуло одно неудачное попадание в аномалию, сильно исказившее его зрение на несколько дней.",
+          "en": "An AK-15 customization inspired by folk motifs, nothing more. According to its creator, the refractive paint pattern was inspired by an unfortunate encounter with an anomaly that severely distorted his vision for several days.",
+          "es": "Personalización de AK-15 con motivos folclóricos, nada más. Según su autor, el patrón de refracción de la pintura se inspiró en un desafortunado encuentro con una anomalía que distorsionó gravemente su visión durante varios días.",
+          "fr": "Personnalisation de l\u0027AK-15 aux motifs folkloriques, sans fioritures. Selon son créateur, ce motif de peinture s\u0027inspire d\u0027un contact malheureux avec une anomalie, qui lui a fortement déformé la vision pendant plusieurs jours.",
+          "ko": "민속풍 문양을 입힌 AK-15 커스터마이징일 뿐, 그 이상도 이하도 아니다. 제작자의 말에 따르면, 굴절되는 듯한 도색 패턴은 이상 현상에 잘못 휘말려 며칠 동안 시야가 심하게 왜곡된 경험에서 착안했다고 한다."
+        }
+      }
+    },
+    {}
+  ]
+}

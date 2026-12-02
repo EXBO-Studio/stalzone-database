@@ -267,14 +267,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 47.48948,
+              "value": 49.299618,
               "formatted": {
                 "value": {
-                  "ru": "47,49 ед",
-                  "en": "47.49 unit(s)",
-                  "es": "47,49 unidad(es)",
-                  "fr": "47,49 unité(s)",
-                  "ko": "47.49 유닛"
+                  "ru": "49,3 ед",
+                  "en": "49.3 unit(s)",
+                  "es": "49,3 unidad(es)",
+                  "fr": "49,3 unité(s)",
+                  "ko": "49.3 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -665,14 +665,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 47.48948,
+              "value": 49.299618,
               "formatted": {
                 "value": {
-                  "ru": "47,49 ед",
-                  "en": "47.49 unit(s)",
-                  "es": "47,49 unidad(es)",
-                  "fr": "47,49 unité(s)",
-                  "ko": "47.49 유닛"
+                  "ru": "49,3 ед",
+                  "en": "49.3 unit(s)",
+                  "es": "49,3 unidad(es)",
+                  "fr": "49,3 unité(s)",
+                  "ko": "49.3 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -692,14 +692,14 @@
                   "ko": "최소 피해"
                 }
               },
-              "value": 30.87881,
+              "value": 32.050076,
               "formatted": {
                 "value": {
-                  "ru": "30,88 ед",
-                  "en": "30.88 unit(s)",
-                  "es": "30,88 unidad(es)",
-                  "fr": "30,88 unité(s)",
-                  "ko": "30.88 유닛"
+                  "ru": "32,05 ед",
+                  "en": "32.05 unit(s)",
+                  "es": "32,05 unidad(es)",
+                  "fr": "32,05 unité(s)",
+                  "ko": "32.05 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -1097,14 +1097,14 @@
                   "ko": "헤드샷 피해 배율"
                 }
               },
-              "value": 1.4,
+              "value": 1.35,
               "formatted": {
                 "value": {
-                  "ru": "x1,4",
-                  "en": "x1.4",
-                  "es": "x1,4",
-                  "fr": "x1,4",
-                  "ko": "x1.4"
+                  "ru": "x1,35",
+                  "en": "x1.35",
+                  "es": "x1,35",
+                  "fr": "x1,35",
+                  "ko": "x1.35"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -2139,14 +2139,14 @@
             "type": "translation",
             "key": "weapon.tooltip.weapon.head_damage_modifier",
             "args": {
-              "modifier": "1.4"
+              "modifier": "1.35"
             },
             "lines": {
-              "ru": "Урон в голову: х1,4",
-              "en": "Headshot damage: x1.4",
-              "es": "Daño por disparo a la cabeza: x1,4",
-              "fr": "Dégât de tir à la tête : x1,4",
-              "ko": "헤드샷 피해: x1.4"
+              "ru": "Урон в голову: х1,35",
+              "en": "Headshot damage: x1.35",
+              "es": "Daño por disparo a la cabeza: x1,35",
+              "fr": "Dégât de tir à la tête : x1,35",
+              "ko": "헤드샷 피해: x1.35"
             }
           }
         },
@@ -2328,9 +2328,9 @@
     },
     {
       "type": "damage",
-      "startDamage": 47.48948,
+      "startDamage": 49.299618,
       "damageDecreaseStart": 6.0,
-      "endDamage": 30.87881,
+      "endDamage": 32.050076,
       "damageDecreaseEnd": 34.0,
       "maxDistance": 60.0
     },

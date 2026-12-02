@@ -1,0 +1,324 @@
+{
+  "id": "9j0l",
+  "category": "device",
+  "name": {
+    "type": "translation",
+    "key": "item.device.dud_svecha.name",
+    "args": {},
+    "lines": {
+      "ru": "Детектор узкого диапазона «Свеча»",
+      "en": "Candle Short Range Detector",
+      "es": "Detector de corto alcance Vela",
+      "fr": "Détecteur Courte Portée « Bougie »",
+      "ko": "촛불 단거리 탐지기"
+    }
+  },
+  "color": "RANK_NEWBIE",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.newbie",
+            "args": {},
+            "lines": {
+              "ru": "Новичок",
+              "en": "Newbie",
+              "es": "Novato",
+              "fr": "Débutant",
+              "ko": "초보자"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.device",
+            "args": {},
+            "lines": {
+              "ru": "Устройства",
+              "en": "Devices",
+              "es": "Dispositivos",
+              "fr": "Appareils",
+              "ko": "장치"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "weapon.tooltip.weapon.info.weapon_type",
+            "args": {},
+            "lines": {
+              "ru": "Тип",
+              "en": "Type",
+              "es": "Tipo",
+              "fr": "Type",
+              "ko": "종류"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "weapon.tooltip.weapon.info.weapon_type.secondary",
+            "args": {},
+            "lines": {
+              "ru": "Вторичное оружие",
+              "en": "Secondary Weapon",
+              "es": "Arma secundaria",
+              "fr": "Arme secondaire",
+              "ko": "보조 무기"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 0.7,
+          "formatted": {
+            "value": {
+              "ru": "0,7 кг",
+              "en": "0.7 kg",
+              "es": "0,7 kg",
+              "fr": "0,7 kg",
+              "ko": "0.7 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.durability",
+            "args": {},
+            "lines": {
+              "ru": "Прочность",
+              "en": "Durability",
+              "es": "Durabilidad",
+              "fr": "Durabilité",
+              "ko": "내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.max_durability",
+            "args": {},
+            "lines": {
+              "ru": "Макс. прочность",
+              "en": "Max. durability",
+              "es": "Durabilidad máx.",
+              "fr": "Durabilité Max.",
+              "ko": "최대 내구도"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": {
+            "type": "translation",
+            "key": "anomaly.tooltip.signal_detector.can_detect_signals",
+            "args": {},
+            "lines": {
+              "ru": "Поиск сигналов",
+              "en": "Searching for signals",
+              "es": "Buscando señales",
+              "fr": "Recherche de signaux",
+              "ko": "신호 탐색 중"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "anomaly.tooltip.signal_detector.info.charge",
+            "args": {},
+            "lines": {
+              "ru": "Заряд",
+              "en": "Charge",
+              "es": "Carga",
+              "fr": "Charge",
+              "ko": "충전"
+            }
+          },
+          "value": 100.0,
+          "formatted": {
+            "value": {
+              "ru": "100%",
+              "en": "100%",
+              "es": "100 %",
+              "fr": "100%",
+              "ko": "100%"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "anomaly.tooltip.signal_detector.info.range",
+            "args": {},
+            "lines": {
+              "ru": "Радиус",
+              "en": "Range",
+              "es": "Alcance",
+              "fr": "Portée",
+              "ko": "범위"
+            }
+          },
+          "value": 50.0,
+          "formatted": {
+            "value": {
+              "ru": "50 м",
+              "en": "50 m",
+              "es": "50 m",
+              "fr": "50 m",
+              "ko": "50 미터"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.device.dud_svecha.description",
+        "args": {},
+        "lines": {
+          "ru": "Детектор для поиска зон аномальной активности. Оснащен простым устройством отслеживания - сила накала нити увеличивается при наведении на искомое направление, при приближении к источнику появляется звуковой сигнал.",
+          "en": "A detector used to locate zones of anomalous activity. It is equipped with a basic tracking device. The wire glows brighter when aimed in the right direction, and it gives off an alarm when in close proximity to a source.",
+          "es": "Detector utilizado para localizar zonas de actividad anómala. Está equipado con un dispositivo de seguimiento básico. El cable brilla más cuando apunta en la dirección correcta y emite una alarma cuando está cerca de una fuente.",
+          "fr": "Un détecteur qui sert à localiser les zones d\u0027activité anormale. Il est équipé d\u0027un système de traque basique. Le fil brille plus fort lorsqu\u0027il est orienté dans la bonne direction, et il émet une alarme quand il arrive à proximité d\u0027une source.",
+          "ko": "이상 활동 지역을 찾는 데 사용되는 탐지기로 기본 추적 장치가 장착되어 있습니다. 올바른 방향으로 조준하면 와이어가 더 밝게 빛나며, 근처에 이상원이 있을 때는 경보음을 발생시킵니다."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "6wl06",
+  "category": "other/skins",
+  "name": {
+    "type": "translation",
+    "key": "item.style.arm.albatros_heavy_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Йети»",
+      "en": "Yeti",
+      "es": "Yeti",
+      "fr": "« Yéti »",
+      "ko": "설인"
+    }
+  },
+  "color": "RANK_LEGEND",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.legend",
+            "args": {},
+            "lines": {
+              "ru": "Легенда",
+              "en": "Legend",
+              "es": "Leyenda",
+              "fr": "Légende",
+              "ko": "전설"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.skins",
+            "args": {},
+            "lines": {
+              "ru": "Косметика",
+              "en": "Cosmetics",
+              "es": "Cosméticos",
+              "fr": "Cosmétique",
+              "ko": "꾸미기"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.style.arm.albatros_heavy_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "В Баре любят травить байки о встречах с неизвестными мутантами в зимней Зоне. Один умелец, всерьез поверивший в существование снежного человека, решил не дожидаться встречи и заранее подготовил соответствующую экипировку: обшил броню лоскутами белой ткани, добавил немного маскировки — и вот уже сам больше похож на легенду из сталкерских баек.\\n\\nПравда, теперь товарищи стараются не терять его из виду во время снегопадов.",
+          "en": "At the Bar, people love telling tall tales about encounters with unknown mutants in the winter Zone. One tinkerer, convinced that the Yeti really existed, decided not to wait for an encounter and prepared accordingly: he covered his armor with scraps of white fabric, added a bit of camouflage—and soon looked more like a legend from stalker stories himself.\\n\\nThe only problem is that his comrades now try not to lose sight of him during snowstorms.",
+          "es": "En el Bar les encanta contar historias sobre encuentros con mutantes desconocidos en la Zona invernal. Un manitas que creía firmemente en la existencia del hombre de las nieves decidió no esperar a encontrárselo y preparar de antemano el equipamiento adecuado: cubrió su armadura con retazos de tela blanca, añadió algo de camuflaje y acabó pareciéndose más a una leyenda de las historias de los acechadores que a una persona corriente.\\n\\nEso sí, ahora sus compañeros procuran no perderlo de vista durante las nevadas.",
+          "fr": "Au Bar, on aime raconter des histoires de rencontres avec des mutants inconnus dans la Zone hivernale. Un bricoleur, qui croyait dur comme fer à l\u0027existence de l\u0027homme des neiges, a décidé de ne pas attendre une éventuelle rencontre et a préparé son équipement en conséquence : il a recouvert son armure de morceaux de tissu blanc, ajouté un peu de camouflage — et voilà qu\u0027il ressemble lui-même davantage à une légende des récits de stalkers.\\n\\nÀ vrai dire, ses camarades veillent désormais à ne pas le perdre de vue pendant les chutes de neige.",
+          "ko": "술집에서는 겨울철 구역에서 정체불명의 돌연변이와 마주쳤다는 이야기가 심심찮게 오간다. 설인의 존재를 진심으로 믿게 된 한 장인은 녀석을 직접 만나기만을 기다리는 대신, 미리 만반의 준비를 하기로 했다. 방어구에 흰 천 조각을 덧대고 위장 효과를 조금 더하자, 어느새 자신이 스토커들의 입에 오르내리는 전설 속 괴물과 더 닮은 모습이 되어버렸다.\\n\\n다만 이제는 눈보라가 몰아칠 때마다 동료들이 그를 놓치지 않으려고 바짝 신경 쓴다고 한다."
+        }
+      }
+    },
+    {}
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "6wrvy",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.famas_winter27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Небесный атлас»",
+      "en": "Celestial Atlas",
+      "es": "Atlas celestial",
+      "fr": "Atlas céleste",
+      "ko": "천공의 지도"
+    }
+  },
+  "color": "RANK_MASTER",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.master",
+            "args": {},
+            "lines": {
+              "ru": "Мастер",
+              "en": "Master",
+              "es": "Maestro",
+              "fr": "Maître",
+              "ko": "마스터"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.famas_winter27.description",
+        "args": {},
+        "lines": {
+          "ru": "Некоторые байки о Зоне говорят, что над ней иногда светит «чужое небо» — звезды выстраиваются в другие узоры, а некоторые созвездия, что должны быть видны в северном полушарии, найти вообще невозможно.\\n\\nПо заявлению ученых, все дело в искажении преломления света, вызванного аномальными образованиями. Однако, очевидно, такие ответы не способны погасить желание сталкеров сочинять все новые и новые мифы.",
+          "en": "Some tales about the Zone say that an “alien sky” sometimes shines above it—stars form unfamiliar patterns, and some constellations that should be visible in the Northern Hemisphere cannot be found at all.\\n\\nAccording to scientists, it is all caused by distortions in the refraction of light created by anomalous formations. Yet such explanations clearly cannot extinguish stalkers’ desire to invent more and more myths.",
+          "es": "Algunas leyendas de la Zona cuentan que, en ocasiones, sobre ella brilla un cielo extraño: las estrellas forman patrones diferentes y ciertas constelaciones que deberían verse desde el hemisferio norte resultan completamente imposibles de encontrar.\\n\\nSegún los científicos, todo se debe a distorsiones en la refracción de la luz provocadas por formaciones anómalas. Sin embargo, está claro que estas explicaciones no bastan para apagar las ganas de los acechadores de inventar cada vez más mitos.",
+          "fr": "Certaines histoires sur la Zone racontent qu\u0027au-dessus d\u0027elle brille parfois un « ciel étranger » : les étoiles forment d\u0027autres motifs, et certaines constellations qui devraient être visibles dans l\u0027hémisphère nord sont tout simplement introuvables.\\n\\nSelon les scientifiques, tout serait dû à une réfraction déformée de la lumière, provoquée par des formations anormales. Toutefois, il est évident que de telles réponses ne sauraient étouffer le désir des stalkers d\u0027inventer sans cesse de nouveaux mythes.",
+          "ko": "구역에는 가끔 하늘이 \u0027다른 세상의 하늘\u0027로 바뀐다는 소문이 떠돈다. 별들이 평소와는 전혀 다른 모양으로 늘어서고, 북반구에서라면 당연히 보여야 할 별자리조차 아무리 찾아도 보이지 않는다는 것이다.\\n\\n학자들은 이상 현상으로 인해 빛의 굴절이 왜곡된 탓이라고 설명한다. 하지만 그런 설명만으로는 스토커들의 상상력을 잠재우기엔 역부족인 모양이다. 그들은 여전히 새로운 괴담과 전설을 만들어내고 있으니 말이다."
+        }
+      }
+    },
+    {},
+    {}
+  ]
+}

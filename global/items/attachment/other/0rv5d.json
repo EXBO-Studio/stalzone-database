@@ -573,6 +573,21 @@
           "type": "item",
           "name": {
             "type": "translation",
+            "key": "item.wpn.ar57.name",
+            "args": {},
+            "lines": {
+              "ru": "«Холодный расчет»",
+              "en": "Cold Calculus",
+              "es": "Cálculo frío",
+              "fr": "« Froid calcul »",
+              "ko": "냉혹한 판단"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
             "key": "item.wpn.lr300.name",
             "args": {},
             "lines": {
@@ -1196,6 +1211,21 @@
               "es": "RSh-12",
               "fr": "RSh-12",
               "ko": "RSh-12"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.chiappa_rhino.name",
+            "args": {},
+            "lines": {
+              "ru": "Chiappa Rhino",
+              "en": "Chiappa Rhino",
+              "es": "Chiappa Rhino",
+              "fr": "Chiappa Rhino",
+              "ko": "키아파 트리플"
             }
           }
         },

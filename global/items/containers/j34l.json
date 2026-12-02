@@ -272,8 +272,8 @@
               "ko": "생체 감염"
             }
           },
-          "value": 10.0,
-          "limit": 40.00004,
+          "value": 0.0,
+          "limit": 3.8146973E-5,
           "withinLimit": true
         },
         {
@@ -308,8 +308,8 @@
               "ko": "열"
             }
           },
-          "value": -50.0,
-          "limit": 40.00004,
+          "value": 0.0,
+          "limit": 240.00003,
           "withinLimit": true
         },
         {

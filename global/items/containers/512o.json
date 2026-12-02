@@ -290,8 +290,8 @@
               "ko": "정신파 에미션"
             }
           },
-          "value": 10.0,
-          "limit": 40.00004,
+          "value": 0.0,
+          "limit": 3.8146973E-5,
           "withinLimit": true
         },
         {
@@ -326,8 +326,8 @@
               "ko": "서리"
             }
           },
-          "value": -50.0,
-          "limit": 20.0,
+          "value": 0.0,
+          "limit": 70.0,
           "withinLimit": true
         }
       ]

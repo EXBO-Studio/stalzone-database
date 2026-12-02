@@ -133,33 +133,6 @@
               "ko": "낮은 관통력"
             }
           }
-        },
-        {
-          "type": "numeric",
-          "name": {
-            "type": "translation",
-            "key": "core.tooltip.stat_name.damage_type.tear",
-            "args": {},
-            "lines": {
-              "ru": "Урон от разрыва",
-              "en": "Laceration damage",
-              "es": "Daño de laceración",
-              "fr": "Dégâts de lacération",
-              "ko": "열상 피해량"
-            }
-          },
-          "value": 16.0,
-          "formatted": {
-            "value": {
-              "ru": "16%",
-              "en": "16%",
-              "es": "16 %",
-              "fr": "16%",
-              "ko": "16%"
-            },
-            "nameColor": "F1AA21",
-            "valueColor": "F1AA21"
-          }
         }
       ]
     },
@@ -210,6 +183,33 @@
           "type": "numeric",
           "name": {
             "type": "translation",
+            "key": "weapon.tooltip.bullet.stat_name.damage",
+            "args": {},
+            "lines": {
+              "ru": "Урон",
+              "en": "Damage",
+              "es": "Daño",
+              "fr": "Dégâts",
+              "ko": "피해"
+            }
+          },
+          "value": 22.500002,
+          "formatted": {
+            "value": {
+              "ru": "+22,5%",
+              "en": "+22.5%",
+              "es": "+22,5 %",
+              "fr": "+22,5%",
+              "ko": "+22.5%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
             "key": "weapon.tooltip.bullet.stat_name.piercing",
             "args": {},
             "lines": {
@@ -220,14 +220,14 @@
               "ko": "방어구 관통력"
             }
           },
-          "value": -20.0,
+          "value": -6.75,
           "formatted": {
             "value": {
-              "ru": "-20%",
-              "en": "-20%",
-              "es": "-20 %",
-              "fr": "-20%",
-              "ko": "-20%"
+              "ru": "-6,75%",
+              "en": "-6.75%",
+              "es": "-6,75 %",
+              "fr": "-6,75%",
+              "ko": "-6.75%"
             },
             "nameColor": "C15252",
             "valueColor": "C15252"
@@ -247,14 +247,14 @@
               "ko": "출혈"
             }
           },
-          "value": 20.0,
+          "value": 10.0,
           "formatted": {
             "value": {
-              "ru": "+20%",
-              "en": "+20%",
-              "es": "+20 %",
-              "fr": "+20%",
-              "ko": "+20%"
+              "ru": "+10%",
+              "en": "+10%",
+              "es": "+10 %",
+              "fr": "+10%",
+              "ko": "+10%"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"
@@ -274,14 +274,14 @@
               "ko": "저지력"
             }
           },
-          "value": 50.0,
+          "value": 70.0,
           "formatted": {
             "value": {
-              "ru": "+50",
-              "en": "+50",
-              "es": "+50",
-              "fr": "+50",
-              "ko": "+50"
+              "ru": "+70",
+              "en": "+70",
+              "es": "+70",
+              "fr": "+70",
+              "ko": "+70"
             },
             "nameColor": "53C353",
             "valueColor": "53C353"
@@ -301,17 +301,71 @@
               "ko": "장갑판 관통"
             }
           },
-          "value": -10.0,
+          "value": -15.000001,
           "formatted": {
             "value": {
-              "ru": "-10%",
-              "en": "-10%",
-              "es": "-10 %",
-              "fr": "-10%",
-              "ko": "-10%"
+              "ru": "-15%",
+              "en": "-15%",
+              "es": "-15 %",
+              "fr": "-15%",
+              "ko": "-15%"
             },
             "nameColor": "C15252",
             "valueColor": "C15252"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.stat_factor.armor_plate_damage",
+            "args": {},
+            "lines": {
+              "ru": "Урон по прочности пластин",
+              "en": "Plate durability damage",
+              "es": "Daño a la durabilidad de las placas",
+              "fr": "Dégâts à la durabilité des plaques",
+              "ko": "장갑판 내구도 피해"
+            }
+          },
+          "value": -30.000002,
+          "formatted": {
+            "value": {
+              "ru": "-30%",
+              "en": "-30%",
+              "es": "-30 %",
+              "fr": "-30%",
+              "ko": "-30%"
+            },
+            "nameColor": "C15252",
+            "valueColor": "C15252"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.stat_factor.limbs_damage_modifier",
+            "args": {},
+            "lines": {
+              "ru": "Модификатор урона по конечностям",
+              "en": "Limb damage modifier",
+              "es": "Modificador de daño en extremidades",
+              "fr": "Modificateur des dégâts aux membres",
+              "ko": "사지 피해 보정치"
+            }
+          },
+          "value": 29.999996,
+          "formatted": {
+            "value": {
+              "ru": "+30%",
+              "en": "+30%",
+              "es": "+30 %",
+              "fr": "+30%",
+              "ko": "+30%"
+            },
+            "nameColor": "53C353",
+            "valueColor": "53C353"
           }
         }
       ]

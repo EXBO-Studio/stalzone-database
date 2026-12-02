@@ -1,0 +1,290 @@
+{
+  "id": "rwl9g",
+  "category": "grenade",
+  "name": {
+    "type": "translation",
+    "key": "item.exp.craft_thunder.name",
+    "args": {},
+    "lines": {
+      "ru": "«Гром»",
+      "en": "Thunder",
+      "es": "Trueno",
+      "fr": "Tonnerre",
+      "ko": "썬더"
+    }
+  },
+  "color": "DEFAULT",
+  "status": {
+    "state": "NONE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.grenade",
+            "args": {},
+            "lines": {
+              "ru": "Гранаты",
+              "en": "Grenades",
+              "es": "Granadas",
+              "fr": "Grenades",
+              "ko": "수류탄"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "core.tooltip.info.weight",
+            "args": {},
+            "lines": {
+              "ru": "Вес",
+              "en": "Weight",
+              "es": "Peso",
+              "fr": "Poids",
+              "ko": "무게"
+            }
+          },
+          "value": 0.1,
+          "formatted": {
+            "value": {
+              "ru": "0,1 кг",
+              "en": "0.1 kg",
+              "es": "0,1 kg",
+              "fr": "0,1 kg",
+              "ko": "0.1 kg"
+            },
+            "nameColor": "838383",
+            "valueColor": "838383"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "weapon.grenade.frag.stats.explosion_on_collide",
+        "args": {},
+        "lines": {
+          "ru": "Взрыв при контакте",
+          "en": "Detonation on contact",
+          "es": "Detonación por contacto",
+          "fr": "Explosion au contact",
+          "ko": "충돌 시 즉시 폭발"
+        }
+      }
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.stats.info.lifetime",
+            "args": {},
+            "lines": {
+              "ru": "Время до срабатывания",
+              "en": "Time until activation",
+              "es": "Tiempo hasta la activación",
+              "fr": "Délai d\u0027activation",
+              "ko": "활성화까지 걸리는 시간"
+            }
+          },
+          "value": 5.0,
+          "formatted": {
+            "value": {
+              "ru": "5 с",
+              "en": "5 sec",
+              "es": "5 s",
+              "fr": "5 s",
+              "ko": "5초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.stats.info.effect_target",
+            "args": {},
+            "lines": {
+              "ru": "Цель",
+              "en": "Target",
+              "es": "Objetivo",
+              "fr": "Cible",
+              "ko": "효과 대상"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.target.enemies",
+            "args": {},
+            "lines": {
+              "ru": "Противники",
+              "en": "Opponents",
+              "es": "Rivales",
+              "fr": "Adversaires",
+              "ko": "적"
+            }
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.stats.info.explosion_size",
+            "args": {},
+            "lines": {
+              "ru": "Радиус действия",
+              "en": "Range",
+              "es": "Alcance",
+              "fr": "Portée",
+              "ko": "범위"
+            }
+          },
+          "value": 6.0,
+          "formatted": {
+            "value": {
+              "ru": "6 м",
+              "en": "6 m",
+              "es": "6 m",
+              "fr": "6 m",
+              "ko": "6 미터"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        },
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "weapon.grenade.effect.stats.info.effect_duration_sec",
+            "args": {},
+            "lines": {
+              "ru": "Длительность действия",
+              "en": "Effect duration",
+              "es": "Duración del efecto",
+              "fr": "Durée de l\u0027effet",
+              "ko": "효과 지속 시간"
+            }
+          },
+          "value": 0.1,
+          "formatted": {
+            "value": {
+              "ru": "0,1 с",
+              "en": "0.1 sec",
+              "es": "0,1 s",
+              "fr": "0,1 s",
+              "ko": "0.1초"
+            },
+            "nameColor": "838383",
+            "valueColor": "EEEEEE"
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "translation",
+        "key": "weapon.grenade.effect.stats.effects",
+        "args": {},
+        "lines": {
+          "ru": "Характеристики",
+          "en": "Properties",
+          "es": "Propiedades",
+          "fr": "Propriétés",
+          "ko": "특성"
+        }
+      },
+      "elements": [
+        {
+          "type": "numeric",
+          "name": {
+            "type": "translation",
+            "key": "stalker.artefact_properties.factor.stamina_regeneration_bonus",
+            "args": {},
+            "lines": {
+              "ru": "Восстановление выносливости",
+              "en": "Stamina recovery",
+              "es": "Recuperación de aguante",
+              "fr": "Récupération d\u0027endurance",
+              "ko": "스태미나 재생"
+            }
+          },
+          "value": -1000.0,
+          "formatted": {
+            "value": {
+              "ru": "-1000%",
+              "en": "-1000%",
+              "es": "-1000 %",
+              "fr": "-1000%",
+              "ko": "-1000%"
+            },
+            "nameColor": "C15252",
+            "valueColor": "C15252"
+          }
+        }
+      ]
+    }
+  ]
+}
