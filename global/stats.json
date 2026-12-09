@@ -2418,6 +2418,74 @@
     }
   },
   {
+    "id": "rudolf-dmg",
+    "category": "SESSION_MODES",
+    "type": "INTEGER",
+    "name": {
+      "type": "translation",
+      "key": "general.stats.stat.rudolf-dmg",
+      "args": {},
+      "lines": {
+        "ru": "Суммарный урон по Рудольфу",
+        "en": "Total damage dealt to Rudolph",
+        "es": "Daño total a Rudolph",
+        "fr": "Dégâts totaux infligés à Rudolphe",
+        "ko": "루돌프에게 가한 누적 피해량"
+      }
+    }
+  },
+  {
+    "id": "rudolf-won",
+    "category": "SESSION_MODES",
+    "type": "INTEGER",
+    "name": {
+      "type": "translation",
+      "key": "general.stats.stat.rudolf-won",
+      "args": {},
+      "lines": {
+        "ru": "Победы над Рудольфом",
+        "en": "Wins against Rudolph",
+        "es": "Victorias sobre Rudolph",
+        "fr": "Victoires sur Rodolphe",
+        "ko": "루돌프 처치 횟수"
+      }
+    }
+  },
+  {
+    "id": "rudolf-deaths",
+    "category": "SESSION_MODES",
+    "type": "INTEGER",
+    "name": {
+      "type": "translation",
+      "key": "general.stats.stat.rudolf-deaths",
+      "args": {},
+      "lines": {
+        "ru": "Смерти на арене Рудольфа",
+        "en": "Deaths in Rudolph\u0027s arena",
+        "es": "Muertes en la arena de Rudolph",
+        "fr": "Morts dans l\u0027arène de Rudolphe",
+        "ko": "루돌프의 투기장에서 사망한 횟수"
+      }
+    }
+  },
+  {
+    "id": "rudolf-streak",
+    "category": "SESSION_MODES",
+    "type": "INTEGER",
+    "name": {
+      "type": "translation",
+      "key": "general.stats.stat.rudolf-streak",
+      "args": {},
+      "lines": {
+        "ru": "Победы над Рудольфом без смертей подряд",
+        "en": "Consecutive wins against Rudolph without dying",
+        "es": "Victorias consecutivas sobre Rudolph sin muertes",
+        "fr": "Victoires consécutives contre Rudolphe sans morts",
+        "ko": "사망 없이 루돌프 연속 처치 횟수"
+      }
+    }
+  },
+  {
     "id": "max-mon-amo",
     "category": "ECONOMY",
     "type": "INTEGER",

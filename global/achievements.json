@@ -6542,11 +6542,11 @@
       "key": "general.achievement.id.new_year_small_but_mighty.desc",
       "args": {},
       "lines": {
-        "ru": "Дойти до финальный позы снеговика",
-        "en": "Unlock the final pose of the snowman",
+        "ru": "Дойти до финальной позы снеговика",
+        "en": "Reach the snowman\u0027s final pose",
         "es": "Desbloquea la pose final del muñeco de nieve",
         "fr": "Déverrouillez la dernière pose du bonhomme de neige",
-        "ko": "눈사람의 최종 포즈를 해금했다."
+        "ko": "눈사람의 최종 포즈를 해금했다"
       }
     },
     "points": 20
@@ -15589,7 +15589,7 @@
         "ru": "«Приемник» есть «Приемник». Если мне предлагают выбирать между группировками, я предпочту не выбирать вовсе.",
         "en": "\"Receiver\" is \"Receiver.\" If I\u0027m asked to choose between factions, I\u0027d rather not choose at all.",
         "es": "Receptor es Receptor. Si me dan a elegir entre facciones, prefiero no elegir ninguna.",
-        "fr": "«Le Récepteur» reste « Le Récepteur ». Si l’on me propose de choisir entre des factions, je préférerai ne pas choisir du tout.",
+        "fr": "Le Récepteur reste le Récepteur. Si l\u0027on me propose de choisir entre des factions, je préférerai ne pas choisir du tout.",
         "ko": "\u0027수신기\u0027는 그저 \u0027수신기\u0027일 뿐이다. 진영 중 하나를 선택하라고 한다면, 차라리 아무것도 선택하지 않겠다."
       }
     },
@@ -15706,5 +15706,229 @@
       }
     },
     "points": 10
+  },
+  {
+    "id": "santa_claus_2026",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.santa_claus_2026.title",
+      "args": {},
+      "lines": {
+        "ru": "Дед Мороз 2026",
+        "en": "Santa 2026",
+        "es": "Papá Noel 2026",
+        "fr": "Père Noël 2026",
+        "ko": "산타 2026"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.santa_claus_2026.desc",
+      "args": {},
+      "lines": {
+        "ru": "Подарить 100 Таинственных подарков",
+        "en": "Give 100 Mysterious Gifts",
+        "es": "Hacer 100 Regalos misteriosos",
+        "fr": "Envoyer 100 cadeaux mystérieux",
+        "ko": "수수께끼의 선물 100개 보냈다"
+      }
+    },
+    "points": 20
+  },
+  {
+    "id": "santa_claus_assistant_2026",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.santa_claus_assistant_2026.title",
+      "args": {},
+      "lines": {
+        "ru": "Помощник Деда Мороза 2026",
+        "en": "Santa\u0027s Helper 2026",
+        "es": "Ayudante de Papá Noel 2026",
+        "fr": "Assistant du Père Noël 2026",
+        "ko": "산타의 조수 2026"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.santa_claus_assistant_2026.desc",
+      "args": {},
+      "lines": {
+        "ru": "Подарить 10 Таинственных подарков",
+        "en": "Give 10 Mysterious Gifts",
+        "es": "Hacer 10 Regalos misteriosos",
+        "fr": "Envoyer 10 cadeaux mystérieux",
+        "ko": "수수께끼의 선물 10개 보냈다"
+      }
+    },
+    "points": 15
+  },
+  {
+    "id": "santa_claus_favorite_2026",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.santa_claus_favorite_2026.title",
+      "args": {},
+      "lines": {
+        "ru": "Любимчик Деда Мороза 2026",
+        "en": "Santa\u0027s Favorite 2026",
+        "es": "El favorito de Papá Noel 2026",
+        "fr": "Favori du Père Noël 2026",
+        "ko": "산타의 총애 2026"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.santa_claus_favorite_2026.desc",
+      "args": {},
+      "lines": {
+        "ru": "Получить 100 Таинственных подарков",
+        "en": "Receive 100 Mysterious Gifts",
+        "es": "Recibir 100 Regalos misteriosos",
+        "fr": "Recevoir 100 cadeaux mystérieux",
+        "ko": "수수께끼의 선물 100개 받았다"
+      }
+    },
+    "points": 20
+  },
+  {
+    "id": "unpacker_2026",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.unpacker_2026.title",
+      "args": {},
+      "lines": {
+        "ru": "Распаковщик 2026",
+        "en": "Unpacker 2026",
+        "es": "Desempaquetador 2026",
+        "fr": "Déballageur 2026",
+        "ko": "개봉 전문가 2026"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.unpacker_2026.desc",
+      "args": {},
+      "lines": {
+        "ru": "Получить 10 Таинственных подарков",
+        "en": "Receive 10 Mysterious Gifts",
+        "es": "Recibir 10 Regalos misteriosos",
+        "fr": "Recevoir 10 cadeaux mystérieux",
+        "ko": "수수께끼의 선물 10개 받았다"
+      }
+    },
+    "points": 15
+  },
+  {
+    "id": "focus_magician",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.focus_magician.title",
+      "args": {},
+      "lines": {
+        "ru": "Фокусник",
+        "en": "The Focus Magician",
+        "es": "The Focus Magician",
+        "fr": "The Focus Magician",
+        "ko": "The Focus Magician"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.focus_magician.desc",
+      "args": {},
+      "lines": {
+        "ru": "Выдается активным участникам Фокус-Группы",
+        "en": "Awarded to active focus group members.",
+        "es": "Awarded to active focus group members.",
+        "fr": "Awarded to active focus group members.",
+        "ko": "Awarded to active focus group members."
+      }
+    },
+    "points": 20
+  },
+  {
+    "id": "through_hell_and_high_water",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.through_hell_and_high_water.title",
+      "args": {},
+      "lines": {
+        "ru": "Сквозь огонь и воду",
+        "en": "Through hell and high water",
+        "es": "Through hell and high water",
+        "fr": "Through hell and high water",
+        "ko": "Through hell and high water"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.through_hell_and_high_water.desc",
+      "args": {},
+      "lines": {
+        "ru": "Заполнил отчетов столько, сколько налоговой и не снилось",
+        "en": "Filed more forms than the tax office ever dreamed of.",
+        "es": "Filed more forms than the tax office ever dreamed of.",
+        "fr": "Filed more forms than the tax office ever dreamed of.",
+        "ko": "Filed more forms than the tax office ever dreamed of."
+      }
+    },
+    "points": 20
+  },
+  {
+    "id": "sneak_peek",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.sneak_peek.title",
+      "args": {},
+      "lines": {
+        "ru": "Одним глазком",
+        "en": "Sneak peek",
+        "es": "Sneak peek",
+        "fr": "Sneak peek",
+        "ko": "Sneak peek"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.sneak_peek.desc",
+      "args": {},
+      "lines": {
+        "ru": "Выдается активным участникам Комьюнити-Тестирования",
+        "en": "Awarded to active Community Testing participants.",
+        "es": "Awarded to active Community Testing participants.",
+        "fr": "Awarded to active Community Testing participants.",
+        "ko": "Awarded to active Community Testing participants."
+      }
+    },
+    "points": 20
+  },
+  {
+    "id": "not_a_feature_but_a_bug",
+    "title": {
+      "type": "translation",
+      "key": "general.achievement.id.not_a_feature_but_a_bug.title",
+      "args": {},
+      "lines": {
+        "ru": "Фич нет, это все баги",
+        "en": "Not a Feature, but a bug",
+        "es": "Not a Feature, but a bug",
+        "fr": "Not a Feature, but a bug",
+        "ko": "Not a Feature, but a bug"
+      }
+    },
+    "description": {
+      "type": "translation",
+      "key": "general.achievement.id.not_a_feature_but_a_bug.desc",
+      "args": {},
+      "lines": {
+        "ru": "Да кто такие эти ваши тестировщики",
+        "en": "Who are those testers of yours?",
+        "es": "Who are those testers of yours?",
+        "fr": "Who are those testers of yours?",
+        "ko": "Who are those testers of yours?"
+      }
+    },
+    "points": 20
   }
 ]

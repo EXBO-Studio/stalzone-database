@@ -1008,6 +1008,33 @@
               "type": "numeric",
               "name": {
                 "type": "translation",
+                "key": "weapon.tooltip.weapon.info.burst_delay",
+                "args": {},
+                "lines": {
+                  "ru": "Задержка между очередями",
+                  "en": "Delay Between Bursts",
+                  "es": "Retardo entre ráfagas",
+                  "fr": "Délai entre les rafales",
+                  "ko": "점사 간 지연시간"
+                }
+              },
+              "value": 0.25,
+              "formatted": {
+                "value": {
+                  "ru": "0,25 с",
+                  "en": "0.25 sec",
+                  "es": "0,25 s",
+                  "fr": "0,25 s",
+                  "ko": "0.25초"
+                },
+                "nameColor": "838383",
+                "valueColor": "EEEEEE"
+              }
+            },
+            {
+              "type": "numeric",
+              "name": {
+                "type": "translation",
                 "key": "weapon.tooltip.weapon.info.burst_shots",
                 "args": {},
                 "lines": {

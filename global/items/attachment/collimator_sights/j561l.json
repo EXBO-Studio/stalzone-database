@@ -8,7 +8,7 @@
     "lines": {
       "ru": "Прицел оптический Барс",
       "en": "Bars Optical Sight",
-      "es": "Mira telescópica de barras",
+      "es": "Mira telescópica Bars",
       "fr": "Viseur optique Bars",
       "ko": "Bars 광학조준경"
     }
@@ -628,14 +628,14 @@
           "type": "item",
           "name": {
             "type": "translation",
-            "key": "item.wpn.lr300.name",
+            "key": "item.wpn.lr300_sg.name",
             "args": {},
             "lines": {
-              "ru": "LR-300",
-              "en": "LR-300",
-              "es": "LR-300",
-              "fr": "LR-300",
-              "ko": "LR-300"
+              "ru": "LR-300 SG",
+              "en": "LR-300 SG",
+              "es": "LR-300 SG",
+              "fr": "LR-300 SG",
+              "ko": "LR-300 SG"
             }
           }
         },
@@ -831,6 +831,21 @@
               "es": "SA-58 CTC",
               "fr": "SA-58 CTC",
               "ko": "SA-58 CTC"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": {
+            "type": "translation",
+            "key": "item.wpn.lr300.name",
+            "args": {},
+            "lines": {
+              "ru": "LR-300",
+              "en": "LR-300",
+              "es": "LR-300",
+              "fr": "LR-300",
+              "ko": "LR-300"
             }
           }
         },

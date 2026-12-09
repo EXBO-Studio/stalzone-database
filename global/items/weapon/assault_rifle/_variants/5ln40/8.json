@@ -3,14 +3,14 @@
   "category": "weapon/assault_rifle",
   "name": {
     "type": "translation",
-    "key": "item.wpn.lr300.name",
+    "key": "item.wpn.lr300_sg.name",
     "args": {},
     "lines": {
-      "ru": "LR-300",
-      "en": "LR-300",
-      "es": "LR-300",
-      "fr": "LR-300",
-      "ko": "LR-300"
+      "ru": "LR-300 SG",
+      "en": "LR-300 SG",
+      "es": "LR-300 SG",
+      "fr": "LR-300 SG",
+      "ko": "LR-300 SG"
     }
   },
   "color": "RANK_MASTER",
@@ -2326,14 +2326,14 @@
       },
       "text": {
         "type": "translation",
-        "key": "item.wpn.lr300.description",
+        "key": "item.wpn.lr300_sg.description",
         "args": {},
         "lines": {
-          "ru": "Новая ступень в развитии знаменитой линейки оружия. Фактически изменения коснулись лишь верхней половины ствольной коробки со стволом, газоотводным узлом и затворной группой, в результате чего повысились эргономичность и надежность, а масса, наоборот, снизилась.",
-          "en": "A new stage of development in this well-known series of weapons. In reality, the alterations only affected the upper receiver, the barrel, the gas port, and the bolt system. The result is a more ergonomic and reliable rifle with reduced weight.",
-          "es": "Una nueva etapa de desarrollo en esta conocida serie de armas. En realidad, las alteraciones solo afectaron a la mitad superior del receptor, con el cañón, la salida de gases y la culata, lo que se tradujo en una mejora de la ergonomía y de la fiabilidad del arma, mientras que su peso, por otro lado, disminuyó.",
-          "fr": "Une nouvelle étape du développement de cette série d\u0027armes bien connue. En réalité, seulement la moitié supérieure du récepteur avec le canon, la culasse et l\u0027évent de gaz ont été altérés. Cela a amélioré l\u0027ergonomie et la fiabilité de l\u0027arme, tout en réduisant son poids.",
-          "ko": "잘 알려진 총기 시리즈의 최신 개량형이다. 실제로는 상부 리시버, 총신, 가스 배출구, 노리쇠에만 개조가 이루어졌고, 그 덕에 보다 인체 공학적이고 신뢰도 높은 무기로 다시 태어났다. 경량화는 덤."
+          "ru": "Поговаривают, этот комплект модернизации LR-300 собирали по индивидуальному заказу для одного из отрядов Наемников, но до адресата груз так и не дошел. В итоге партия разошлась по Зоне штучными экземплярами, за которыми до сих пор яростно охотятся коллекционеры.\\n\\nОт заводской версии оружие отличает переработанная геометрия цевья со вставками из углепластика, поддержка системы SOPMOD и глубокое холодное анодирование ствольной коробки. Матовый зимний камуфляж полностью скрывает очертания винтовки, делая ее практически неразличимой на фоне заснеженной местности.",
+          "en": "Rumor has it that this LR-300 upgrade kit was custom-built for a Mercenary squad, but the shipment never reached its intended recipients. Instead, individual kits found their way across the Zone, where they remain fiercely sought after by collectors to this day.\\n\\nUnlike the factory model, this version features a redesigned handguard with carbon fiber inserts, SOPMOD compatibility, and a deep, cold-anodized finish on the receiver. Its matte winter camouflage completely breaks up the rifle\u0027s silhouette, making it nearly indistinguishable against snow-covered terrain.",
+          "es": "Se rumorea que este pack de modernización de LR-300 fue fabricado por encargo para uno de los destacamentos de los Mercenarios, pero el cargamento nunca llegó a su destinatario. Al final, los ejemplares del lote acabaron dispersos por la Zona, donde los coleccionistas siguen buscándolos con desesperación.\\n\\nEl arma se distingue de la versión de fábrica por la geometría rediseñada del guardamanos con inserciones de fibra de carbono, la compatibilidad con el sistema SOPMOD y el anodizado profundo en frío del cajón de mecanismos. Su camuflaje invernal mate difumina por completo el contorno del fusil, haciéndolo prácticamente indistinguible sobre terrenos nevados.",
+          "fr": "On raconte que ce kit de modernisation LR-300 a été fabriqué sur commande pour l\u0027une des escouades de mercenaires, mais que la cargaison n\u0027est jamais parvenue à son destinataire. Finalement, le lot s\u0027est dispersé dans la Zone, pièce par pièce, et les collectionneurs continuent de les traquer avec acharnement.\\n\\n\\n\\nPar rapport à la version d\u0027usine, cette arme se distingue par la géométrie remaniée du garde-main, dotée d\u0027inserts en fibre de carbone, la compatibilité avec le système SOPMOD et l\u0027anodisation à froid profonde du boîtier. Le camouflage hivernal mat dissimule entièrement les contours du fusil, le rendant pratiquement indiscernable sur fond de paysage enneigé.",
+          "ko": "이 LR-300 개조 키트는 용병 부대 중 한 곳의 특별 주문을 받아 제작되었다는 소문이 있다. 하지만 화물은 끝내 목적지에 도착하지 못했다. 결국 소량의 물량이 낱개로 구역 곳곳에 흩어졌고, 지금도 수집가들이 눈에 불을 켜고 찾아다니는 희귀품이 되었다.기본형과 비교하면 핸드가드의 형태가 새롭게 설계되었으며, 탄소섬유 강화 플라스틱 인서트가 적용되었다. SOPMOD 시스템을 지원하고, 총몸에는 깊은 냉간 아노다이징 처리가 되어 있다. 무광 겨울 위장 도색은 소총의 윤곽을 완전히 감춰 눈 덮인 지형 속에 거의 녹아들게 한다."
         }
       }
     }

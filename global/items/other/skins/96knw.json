@@ -1,0 +1,121 @@
+{
+  "id": "96knw",
+  "category": "other/skins",
+  "name": {
+    "type": "translation",
+    "key": "item.style.arm.bars_ny27.name",
+    "args": {},
+    "lines": {
+      "ru": "Бронекостюм «Манул»",
+      "en": "Manul Armored Suit",
+      "es": "Traje blindado Manul",
+      "fr": "Combinaison Blindée « Manul »",
+      "ko": "마눌 장갑 슈트"
+    }
+  },
+  "color": "RANK_LEGEND",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.legend",
+            "args": {},
+            "lines": {
+              "ru": "Легенда",
+              "en": "Legend",
+              "es": "Leyenda",
+              "fr": "Légende",
+              "ko": "전설"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.skins",
+            "args": {},
+            "lines": {
+              "ru": "Косметика",
+              "en": "Cosmetics",
+              "es": "Cosméticos",
+              "fr": "Cosmétique",
+              "ko": "꾸미기"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.style.arm.bars_ny27.description",
+        "args": {},
+        "lines": {
+          "ru": "Экспериментальная модификация «Барса» ограниченной серии, созданная для работы разведгрупп в сложной помеховой обстановке и при ограниченной видимости. Из-за характерных \"ушек\" на макушке и светящегося визора с вертикальным прищуром бойцов в этом костюме быстро прозвали «кошаками». Однако за забавным видом костюма скрываются весьма нешуточные технологии: «уши» являются антеннами связи в условиях высокой концентрации электромагнитных полей, а \"глаза\" — защитными линзами со специальными светофильтрами. Пока враги теряют связь и бродят как слепые котята, бойцы в «Мануле» полностью контролируют обстановку.",
+          "en": "A limited-production experimental variant of the Snow Leopard, designed for reconnaissance teams operating in environments with heavy electromagnetic interference and limited visibility. The distinctive “ears” on top of the helmet and the glowing visor with its narrow vertical slits quickly earned operatives wearing the suit the nickname “cats.” Behind the suit’s amusing appearance, however, lies some serious technology: the “ears” serve as communication antennas in environments with intense electromagnetic interference, while the “eyes” are protective lenses equipped with specialized optical filters. While enemy forces lose communications and stumble around like blind kittens, operatives equipped with the Manul remain in complete control of the situation.",
+          "es": "Modificación experimental del Leopardo de las Nieves de edición limitada, diseñada para grupos de reconocimiento que operan en condiciones de fuertes interferencias y visibilidad reducida. Debido a las características orejitas en la parte superior del casco y al visor luminoso con pupilas verticales, los combatientes que llevaban este traje no tardaron en ganarse el apodo de gatunos. Sin embargo, tras su peculiar aspecto se esconde una tecnología nada desdeñable: las orejas son antenas de comunicación diseñadas para entornos con una elevada concentración de campos electromagnéticos, mientras que los ojos son lentes protectoras con filtros ópticos especiales. Mientras los enemigos pierden las comunicaciones y deambulan como gatitos ciegos, los combatientes equipados con Manul mantienen la situación bajo control.",
+          "fr": "Modification expérimentale de la série limitée « Bars », conçue pour les opérations de groupes de reconnaissance dans un environnement fortement brouillé et par visibilité réduite. En raison des « oreilles » caractéristiques sur le sommet du casque et de la visière lumineuse au plissement vertical, les soldats portant cette combinaison furent rapidement surnommés les « chats ». Cependant, derrière l\u0027apparence amusante de la combinaison se cachent des technologies on ne peut plus sérieuses : les « oreilles » sont des antennes de communication conçues pour fonctionner dans des conditions de forte concentration de champs électromagnétiques, tandis que les « yeux » sont des lentilles de protection dotées de filtres optiques spéciaux. Pendant que les ennemis perdent leurs communications et errent comme des chatons aveugles, les soldats en « Manul » gardent une maîtrise totale de la situation.",
+          "ko": "복잡한 전파 방해 환경과 제한된 시야에서 작전을 수행하는 정찰조를 위해 제작된 \u0027설표\u0027의 한정판 실험형 개량 모델이다. 정수리 부분에 달린 독특한 \u0027귀\u0027와 세로로 가늘게 빛나는 바이저 때문에 이 슈트를 착용한 전투원들은 곧 \u0027고양이들\u0027이라는 별명으로 불리게 되었다.하지만 우스꽝스러운 외형 뒤에는 결코 가볍지 않은 기술력이 숨어 있다. \u0027귀\u0027는 전자기장이 강하게 형성된 환경에서도 통신을 유지하는 안테나이며, \u0027눈\u0027은 특수 광학 필터가 장착된 보호 렌즈다. 적들이 통신이 끊긴 채 눈먼 새끼 고양이처럼 헤매는 동안, \u0027마눌\u0027을 착용한 전투원들은 전장을 완벽하게 장악한다."
+        }
+      }
+    },
+    {}
+  ]
+}

@@ -93,14 +93,14 @@
               "ko": "무게"
             }
           },
-          "value": 0.128,
+          "value": 0.105,
           "formatted": {
             "value": {
-              "ru": "0,13 кг",
-              "en": "0.13 kg",
-              "es": "0,13 kg",
-              "fr": "0,13 kg",
-              "ko": "0.13 kg"
+              "ru": "0,1 кг",
+              "en": "0.1 kg",
+              "es": "0,1 kg",
+              "fr": "0,1 kg",
+              "ko": "0.1 kg"
             },
             "nameColor": "838383",
             "valueColor": "838383"
