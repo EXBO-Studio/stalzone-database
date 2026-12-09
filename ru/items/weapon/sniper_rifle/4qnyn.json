@@ -3,7 +3,7 @@
   "category": "weapon/sniper_rifle",
   "name": {
     "type": "translation",
-    "key": "item.wpn.ptrd.name",
+    "key": "item.wpn.ptrd_m.name",
     "args": {},
     "lines": {
       "ru": "ПТРД-М",
@@ -295,14 +295,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 327.0,
+              "value": 345.0,
               "formatted": {
                 "value": {
-                  "ru": "327 ед",
-                  "en": "327 unit(s)",
-                  "es": "327 unidad(es)",
-                  "fr": "327 unité(s)",
-                  "ko": "327 유닛"
+                  "ru": "345 ед",
+                  "en": "345 unit(s)",
+                  "es": "345 unidad(es)",
+                  "fr": "345 unité(s)",
+                  "ko": "345 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -666,14 +666,14 @@
                   "ko": "피해량"
                 }
               },
-              "value": 327.0,
+              "value": 345.0,
               "formatted": {
                 "value": {
-                  "ru": "327 ед",
-                  "en": "327 unit(s)",
-                  "es": "327 unidad(es)",
-                  "fr": "327 unité(s)",
-                  "ko": "327 유닛"
+                  "ru": "345 ед",
+                  "en": "345 unit(s)",
+                  "es": "345 unidad(es)",
+                  "fr": "345 unité(s)",
+                  "ko": "345 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -693,14 +693,14 @@
                   "ko": "최소 피해"
                 }
               },
-              "value": 327.0,
+              "value": 345.0,
               "formatted": {
                 "value": {
-                  "ru": "327 ед",
-                  "en": "327 unit(s)",
-                  "es": "327 unidad(es)",
-                  "fr": "327 unité(s)",
-                  "ko": "327 유닛"
+                  "ru": "345 ед",
+                  "en": "345 unit(s)",
+                  "es": "345 unidad(es)",
+                  "fr": "345 unité(s)",
+                  "ko": "345 유닛"
                 },
                 "nameColor": "838383",
                 "valueColor": "EEEEEE"
@@ -2209,9 +2209,9 @@
     },
     {
       "type": "damage",
-      "startDamage": 327.0,
+      "startDamage": 345.0,
       "damageDecreaseStart": 50.0,
-      "endDamage": 327.0,
+      "endDamage": 345.0,
       "damageDecreaseEnd": 150.0,
       "maxDistance": 250.0
     },
@@ -2223,14 +2223,14 @@
       },
       "text": {
         "type": "translation",
-        "key": "item.wpn.ptrd.description",
+        "key": "item.wpn.ptrd_m.description",
         "args": {},
         "lines": {
-          "ru": "Противотанковое однозарядное ружье с укороченным стволом и самодельным креплением для различных прицелов. Для точной стрельбы необходимо принять лежачее положение.",
-          "en": "A single-shot anti-tank weapon with a shortened barrel and an improvised mount for various types of sights. For the sake of accuracy, this weapon should be fired from a prone position.",
-          "es": "Arma antitanque de un solo disparo con cañón acortado y montura improvisada para diversos tipos de miras. En aras de la precisión, esta arma debe dispararse desde una posición tumbada.",
-          "fr": "Une arme antichar à un coup avec un canon raccourci et un rail improvisé pour divers viseurs. Pour une meilleure précision, il est nécessaire de prendre une position couchée.",
-          "ko": "단발식 대전차 무기로, 포신이 짧다. 게다가 다양한 조준경을 달 수 있도록 거치대가 마련되어 있다. 높은 명중률을 원한다면, 엎드린 채로 쏘는 게 권장된다."
+          "ru": "Редкий образец модернизации ПТРД, разработанный умельцами Черного Рынка. Система теплоотвода на основе \"Криогена\" нейтрализует тепловую нагрузку на металл сразу после выстрела, многократно продлевая ресурс ствола.",
+          "en": "A rare modification of the PTRD developed by Black Market craftsmen. Its Cryogen-based cooling system dissipates thermal stress on the metal immediately after firing, significantly extending the barrel\u0027s service life.",
+          "es": "Rara variante modernizada de PTRD, desarrollada por los artesanos del Mercado Negro. El sistema de disipación térmica basado en Criógeno neutraliza la carga térmica sobre el metal inmediatamente después del disparo, prolongando considerablemente la vida útil del cañón.",
+          "fr": "Rare exemplaire de modernisation du PTRD, mis au point par les experts du Marché Noir. Le système de dissipation thermique à base de « Cryogène » neutralise la charge thermique du métal immédiatement après le tir, prolongeant considérablement la durée de vie du canon.",
+          "ko": "블랙마켓의 기술자들이 개발한 희귀한 덱탸료프 대전차소총 개조 모델이다. \u0027극저온냉각제\u0027를 이용한 열 방출 시스템이 발사 직후 총열의 금속에 가해지는 열부하를 제거해 총열의 수명을 몇 배나 연장한다."
         }
       }
     }

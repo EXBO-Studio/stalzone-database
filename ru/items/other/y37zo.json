@@ -1,0 +1,121 @@
+{
+  "id": "y37zo",
+  "category": "other",
+  "name": {
+    "type": "translation",
+    "key": "item.motif.wpn.gauss_newyear27.name",
+    "args": {},
+    "lines": {
+      "ru": "«Кельвин»",
+      "en": "Kelvin",
+      "es": "Kelvin",
+      "fr": "Kelvin",
+      "ko": "«켈빈»"
+    }
+  },
+  "color": "RANK_LEGEND",
+  "status": {
+    "state": "PERSONAL_ON_USE"
+  },
+  "infoBlocks": [
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": [
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.rank",
+            "args": {},
+            "lines": {
+              "ru": "Ранг",
+              "en": "Rank",
+              "es": "Rango",
+              "fr": "Rang",
+              "ko": "등급"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.rank.legend",
+            "args": {},
+            "lines": {
+              "ru": "Легенда",
+              "en": "Legend",
+              "es": "Leyenda",
+              "fr": "Légende",
+              "ko": "전설"
+            }
+          }
+        },
+        {
+          "type": "key-value",
+          "key": {
+            "type": "translation",
+            "key": "core.tooltip.info.category",
+            "args": {},
+            "lines": {
+              "ru": "Класс",
+              "en": "Class",
+              "es": "Clase",
+              "fr": "Classe",
+              "ko": "클래스"
+            }
+          },
+          "value": {
+            "type": "translation",
+            "key": "core.handbook.category.weapon_motif",
+            "args": {},
+            "lines": {
+              "ru": "Мотив оружия",
+              "en": "Weapon motif",
+              "es": "Motivo para arma",
+              "fr": "Motif d\u0027arme",
+              "ko": "무기 장식"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "list",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "elements": []
+    },
+    {
+      "type": "text",
+      "title": {
+        "type": "text",
+        "text": ""
+      },
+      "text": {
+        "type": "translation",
+        "key": "item.motif.wpn.gauss_newyear27.description",
+        "args": {},
+        "lines": {
+          "ru": "Экспериментальный образец Винтовки Гаусса с криогенным охлаждением электромагнитного тракта на базе одноименного артефакта. По заверениям автора разработки, сверхнизкие температуры многократно снижают сопротивление медных катушек и полностью раскрывают их потенциал, позволяя вести интенсивную стрельбу без риска перегрева.",
+          "en": "An experimental Gauss Rifle prototype featuring an electromagnetic assembly cryogenically cooled by the artifact of the same name. According to its designer, ultra-low temperatures drastically reduce the electrical resistance of the copper coils, unlocking their full potential and enabling sustained fire without the risk of overheating.",
+          "es": "Prototipo experimental de fusil Gauss con un sistema de refrigeración criogénica del conjunto electromagnético basado en el artefacto homónimo. Según su creador, las temperaturas extremadamente bajas reducen considerablemente la resistencia de las bobinas de cobre y permiten aprovechar todo su potencial, haciendo posible mantener un ritmo de fuego intenso sin riesgo de sobrecalentamiento.",
+          "fr": "Prototype expérimental d\u0027un fusil Gauss doté d\u0027un refroidissement cryogénique du circuit électromagnétique, basé sur l\u0027artefact éponyme. Selon les affirmations de son concepteur, les températures extrêmement basses réduisent considérablement la résistance des bobines de cuivre et libèrent pleinement leur potentiel, permettant un tir intensif sans risque de surchauffe.",
+          "ko": "동명의 아티팩트를 기반으로 전자기 발사 경로에 극저온 냉각 기술을 적용한 실험용 가우스 소총이다. 개발자의 설명에 따르면, 초저온 환경은 구리 코일의 저항을 몇 배나 낮춰 코일의 성능을 최대한 끌어낼 수 있으며, 과열 위험 없이 집중 사격을 지속할 수 있게 해준다."
+        }
+      }
+    },
+    {}
+  ]
+}

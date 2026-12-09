@@ -6,11 +6,11 @@
     "key": "item.att.silencer_imkas.name",
     "args": {},
     "lines": {
-      "ru": "Имкас ПСУЗВ–11ТМ.12",
-      "en": "PSUZV-11TM.12 Imkas",
-      "es": "PSUZV-11TM.12 Imkas",
-      "fr": "PSUZV-11TM.12 Imkas",
-      "ko": "IMKAS PSUZV-11TM.12 소음기"
+      "ru": "ПББС-13",
+      "en": "SAFS-13",
+      "es": "Silenciador-13",
+      "fr": "PBBS-13",
+      "ko": "소음기-13"
     }
   },
   "color": "RANK_VETERAN",

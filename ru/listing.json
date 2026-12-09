@@ -8560,6 +8560,26 @@
     }
   },
   {
+    "data": "/items/containers/1pnr.json",
+    "icon": "/icons/containers/1pnr.png",
+    "name": {
+      "type": "translation",
+      "key": "item.cont.quiver.name",
+      "args": {},
+      "lines": {
+        "ru": "Контейнер «Колчан»",
+        "en": "Quiver Container",
+        "es": "Contenedor Carcaj",
+        "fr": "Conteneur « Carquois »",
+        "ko": "화살통 컨테이너"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/containers/g35n.json",
     "icon": "/icons/containers/g35n.png",
     "name": {
@@ -14780,6 +14800,26 @@
     }
   },
   {
+    "data": "/items/other/skins/96knw.json",
+    "icon": "/icons/other/skins/96knw.png",
+    "name": {
+      "type": "translation",
+      "key": "item.style.arm.bars_ny27.name",
+      "args": {},
+      "lines": {
+        "ru": "Бронекостюм «Манул»",
+        "en": "Manul Armored Suit",
+        "es": "Traje blindado Manul",
+        "fr": "Combinaison Blindée « Manul »",
+        "ko": "마눌 장갑 슈트"
+      }
+    },
+    "color": "RANK_LEGEND",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/other/g4956.json",
     "icon": "/icons/other/g4956.png",
     "name": {
@@ -19352,6 +19392,26 @@
         "es": "Casanova",
         "fr": "« Casanova »",
         "ko": "카사노바"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/okg1o.json",
+    "icon": "/icons/other/okg1o.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.cont.quiver_newyear27.name",
+      "args": {},
+      "lines": {
+        "ru": "Снежный «Колчан»",
+        "en": "Snow Quiver",
+        "es": "Carcaj de nieve",
+        "fr": "« Carquois » du Froid",
+        "ko": "눈 화살통"
       }
     },
     "color": "RANK_MASTER",
@@ -25480,6 +25540,26 @@
     }
   },
   {
+    "data": "/items/other/y37zo.json",
+    "icon": "/icons/other/y37zo.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.gauss_newyear27.name",
+      "args": {},
+      "lines": {
+        "ru": "«Кельвин»",
+        "en": "Kelvin",
+        "es": "Kelvin",
+        "fr": "Kelvin",
+        "ko": "«켈빈»"
+      }
+    },
+    "color": "RANK_LEGEND",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
     "data": "/items/other/skins/knlgv.json",
     "icon": "/icons/other/skins/knlgv.png",
     "name": {
@@ -25695,6 +25775,46 @@
       }
     },
     "color": "RANK_LEGEND",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/g40gp.json",
+    "icon": "/icons/other/g40gp.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.lr300_newyear27.name",
+      "args": {},
+      "lines": {
+        "ru": "Новогодняя LR-300",
+        "en": "New Year LR-300",
+        "es": "LR-300 de Año Nuevo",
+        "fr": "LR-300 du Nouvel An",
+        "ko": "새해의 LR-300"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/other/zz7pn.json",
+    "icon": "/icons/other/zz7pn.png",
+    "name": {
+      "type": "translation",
+      "key": "item.motif.wpn.ptrd_newyear27.name",
+      "args": {},
+      "lines": {
+        "ru": "Новогодняя ПТРД",
+        "en": "New Year PTRD",
+        "es": "PTRD de Año Nuevo",
+        "fr": "PTRD du Nouvel An",
+        "ko": "새해의 덱탸료프 대전차소총"
+      }
+    },
+    "color": "RANK_MASTER",
     "status": {
       "state": "PERSONAL_ON_USE"
     }
@@ -29784,14 +29904,14 @@
     "icon": "/icons/weapon/assault_rifle/5ln40.png",
     "name": {
       "type": "translation",
-      "key": "item.wpn.lr300.name",
+      "key": "item.wpn.lr300_sg.name",
       "args": {},
       "lines": {
-        "ru": "LR-300",
-        "en": "LR-300",
-        "es": "LR-300",
-        "fr": "LR-300",
-        "ko": "LR-300"
+        "ru": "LR-300 SG",
+        "en": "LR-300 SG",
+        "es": "LR-300 SG",
+        "fr": "LR-300 SG",
+        "ko": "LR-300 SG"
       }
     },
     "color": "RANK_MASTER",
@@ -30304,7 +30424,7 @@
     "icon": "/icons/weapon/sniper_rifle/4qnyn.png",
     "name": {
       "type": "translation",
-      "key": "item.wpn.ptrd.name",
+      "key": "item.wpn.ptrd_m.name",
       "args": {},
       "lines": {
         "ru": "ПТРД-М",
@@ -30572,6 +30692,46 @@
         "es": "SA-58 CTC",
         "fr": "SA-58 CTC",
         "ko": "SA-58 CTC"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/sniper_rifle/g4m6p.json",
+    "icon": "/icons/weapon/sniper_rifle/g4m6p.png",
+    "name": {
+      "type": "translation",
+      "key": "item.wpn.ptrd.name",
+      "args": {},
+      "lines": {
+        "ru": "ПТРД",
+        "en": "PTRD",
+        "es": "PTRD",
+        "fr": "PTRD",
+        "ko": "덱탸료프 대전차소총"
+      }
+    },
+    "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/weapon/assault_rifle/zz2dn.json",
+    "icon": "/icons/weapon/assault_rifle/zz2dn.png",
+    "name": {
+      "type": "translation",
+      "key": "item.wpn.lr300.name",
+      "args": {},
+      "lines": {
+        "ru": "LR-300",
+        "en": "LR-300",
+        "es": "LR-300",
+        "fr": "LR-300",
+        "ko": "LR-300"
       }
     },
     "color": "RANK_MASTER",
@@ -30887,11 +31047,11 @@
       "key": "item.wpn.ptrd_a.name",
       "args": {},
       "lines": {
-        "ru": "ПТРД-М (А)",
-        "en": "PTRD-M (A)",
-        "es": "PTRD-M (A)",
-        "fr": "PTRD-M (A)",
-        "ko": "PTRD-M (A)"
+        "ru": "ПТРД (А)",
+        "en": "PTRD (A)",
+        "es": "PTRD (A)",
+        "fr": "PTRD (A)",
+        "ko": "덱탸료프 대전차소총 (А)"
       }
     },
     "color": "RANK_MASTER",
@@ -33729,7 +33889,7 @@
       "lines": {
         "ru": "Прицел оптический Барс",
         "en": "Bars Optical Sight",
-        "es": "Mira telescópica de barras",
+        "es": "Mira telescópica Bars",
         "fr": "Viseur optique Bars",
         "ko": "Bars 광학조준경"
       }
@@ -36287,11 +36447,11 @@
       "key": "item.att.silencer_imkas.name",
       "args": {},
       "lines": {
-        "ru": "Имкас ПСУЗВ–11ТМ.12",
-        "en": "PSUZV-11TM.12 Imkas",
-        "es": "PSUZV-11TM.12 Imkas",
-        "fr": "PSUZV-11TM.12 Imkas",
-        "ko": "IMKAS PSUZV-11TM.12 소음기"
+        "ru": "ПББС-13",
+        "en": "SAFS-13",
+        "es": "Silenciador-13",
+        "fr": "PBBS-13",
+        "ko": "소음기-13"
       }
     },
     "color": "RANK_VETERAN",
@@ -40675,6 +40835,26 @@
       }
     },
     "color": "RANK_MASTER",
+    "status": {
+      "state": "PERSONAL_ON_USE"
+    }
+  },
+  {
+    "data": "/items/armor/combined/2ovo6.json",
+    "icon": "/icons/armor/combined/2ovo6.png",
+    "name": {
+      "type": "translation",
+      "key": "item.arm.bars.name",
+      "args": {},
+      "lines": {
+        "ru": "Бронекостюм «Барс»",
+        "en": "Snow Leopard Armored Suit",
+        "es": "Traje blindado Leopardo de las Nieves",
+        "fr": "Combinaison Blindée « Bars »",
+        "ko": "설표 장갑 슈트"
+      }
+    },
+    "color": "RANK_LEGEND",
     "status": {
       "state": "PERSONAL_ON_USE"
     }
