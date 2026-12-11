@@ -15827,10 +15827,10 @@
       "args": {},
       "lines": {
         "ru": "Фокусник",
-        "en": "The Focus Magician",
-        "es": "The Focus Magician",
-        "fr": "The Focus Magician",
-        "ko": "The Focus Magician"
+        "en": "Focusist",
+        "es": "Mago",
+        "fr": "Magicien",
+        "ko": "마술사"
       }
     },
     "description": {
@@ -15839,10 +15839,10 @@
       "args": {},
       "lines": {
         "ru": "Выдается активным участникам Фокус-Группы",
-        "en": "Awarded to active focus group members.",
-        "es": "Awarded to active focus group members.",
-        "fr": "Awarded to active focus group members.",
-        "ko": "Awarded to active focus group members."
+        "en": "Awarded to active members of the Focus Group",
+        "es": "Se entrega a los participantes activos del grupo focal",
+        "fr": "Délivré aux participants actifs du groupe de discussion.",
+        "ko": "포커스 그룹의 활동적인 참여자에게 지급됩니다"
       }
     },
     "points": 20
@@ -15855,10 +15855,10 @@
       "args": {},
       "lines": {
         "ru": "Сквозь огонь и воду",
-        "en": "Through hell and high water",
-        "es": "Through hell and high water",
-        "fr": "Through hell and high water",
-        "ko": "Through hell and high water"
+        "en": "Through Fire and Water",
+        "es": "Contra viento y marea",
+        "fr": "Contre vents et marées",
+        "ko": "불과 물을 헤치고"
       }
     },
     "description": {
@@ -15867,10 +15867,10 @@
       "args": {},
       "lines": {
         "ru": "Заполнил отчетов столько, сколько налоговой и не снилось",
-        "en": "Filed more forms than the tax office ever dreamed of.",
-        "es": "Filed more forms than the tax office ever dreamed of.",
-        "fr": "Filed more forms than the tax office ever dreamed of.",
-        "ko": "Filed more forms than the tax office ever dreamed of."
+        "en": "Filled out more reports than the IRS could ever dream of",
+        "es": "He rellenado tantos informes que ni la Agencia Tributaria podría soñarlo.",
+        "fr": "A rempli tellement de rapports que même le fisc n\u0027aurait pas osé en rêver.",
+        "ko": "세무서도 꿈도 못 꿀 만큼 보고서를 작성했다"
       }
     },
     "points": 20
@@ -15883,10 +15883,10 @@
       "args": {},
       "lines": {
         "ru": "Одним глазком",
-        "en": "Sneak peek",
-        "es": "Sneak peek",
-        "fr": "Sneak peek",
-        "ko": "Sneak peek"
+        "en": "Just a Peek",
+        "es": "Con un ojito",
+        "fr": "Juste un coup d\u0027œil",
+        "ko": "슬쩍 엿보기"
       }
     },
     "description": {
@@ -15895,10 +15895,10 @@
       "args": {},
       "lines": {
         "ru": "Выдается активным участникам Комьюнити-Тестирования",
-        "en": "Awarded to active Community Testing participants.",
-        "es": "Awarded to active Community Testing participants.",
-        "fr": "Awarded to active Community Testing participants.",
-        "ko": "Awarded to active Community Testing participants."
+        "en": "Awarded to active participants in Community Testing",
+        "es": "Se concede a los participantes activos de las pruebas de la comunidad",
+        "fr": "Délivré aux participants actifs des tests communautaires.",
+        "ko": "커뮤니티 테스트에 적극적으로 참여한 플레이어에게 지급됩니다"
       }
     },
     "points": 20
@@ -15911,10 +15911,10 @@
       "args": {},
       "lines": {
         "ru": "Фич нет, это все баги",
-        "en": "Not a Feature, but a bug",
-        "es": "Not a Feature, but a bug",
-        "fr": "Not a Feature, but a bug",
-        "ko": "Not a Feature, but a bug"
+        "en": "There Are No Features, Only Bugs",
+        "es": "No hay funcionalidades, todo son errores",
+        "fr": "Il n\u0027y a pas de fonctionnalités, ce sont tous des bugs.",
+        "ko": "기능은 없고 버그만 있습니다"
       }
     },
     "description": {
@@ -15923,10 +15923,10 @@
       "args": {},
       "lines": {
         "ru": "Да кто такие эти ваши тестировщики",
-        "en": "Who are those testers of yours?",
-        "es": "Who are those testers of yours?",
-        "fr": "Who are those testers of yours?",
-        "ko": "Who are those testers of yours?"
+        "en": "Who Are These Testers, Anyway?",
+        "es": "Pero ¿quiénes son esos probadores vuestros?",
+        "fr": "Mais qui sont donc ces fameux testeurs dont vous parlez ?",
+        "ko": "대체 그 테스트 담당자들이란 건 누구야?"
       }
     },
     "points": 20
